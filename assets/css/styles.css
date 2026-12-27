@@ -201,11 +201,11 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .mouse-icon {
   display: block; width: 34px; height: 44px; max-width: 34px; min-height: 0; flex: 0 0 34px;
   margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none;
-  object-fit: contain; object-position: center; cursor: default; pointer-events: none;
+  object-fit: contain; object-position: center; cursor: default; pointer-events: auto;
   transform: translateY(0) scale(1); transform-origin: center;
   transition: transform .18s cubic-bezier(.2,.8,.2,1), filter .18s ease;
 }
-.key-group:hover .mouse-icon { transform: translateY(-3px) scale(1.1); filter: drop-shadow(0 5px 5px rgba(32,38,45,.18)); }
+.mouse-icon:hover { transform: translateY(-3px) scale(1.1); filter: drop-shadow(0 5px 5px rgba(32,38,45,.18)); }
 .section-row { padding: 15px 0 7px; color: #8a959d; font-size: 10px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .section-row + .shortcut-row { padding-top: 9px; }
 .empty-state { padding: 50px 20px; border: 1px dashed #d5dcdf; border-radius: 12px; background: rgba(255,255,255,.7); text-align: center; }
@@ -340,7 +340,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 \n@media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .keycap, .mouse-icon { transition: none !important; }
-  .keycap:hover, .key-group:hover .mouse-icon { transform: none; filter: none; }
+  .keycap:hover, .mouse-icon:hover { transform: none; filter: none; }
 }
 
 .app-switcher-label { color: #929ba3; font-size: 9px; font-weight: 800; letter-spacing: .13em; }

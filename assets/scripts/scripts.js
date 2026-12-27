@@ -328,7 +328,7 @@ function fillTable(data, tableBody, category) {
         image.className = "mouse-icon";
         image.loading = "lazy";
         image.draggable = false;
-        image.style.pointerEvents = "none";
+        image.style.pointerEvents = "auto";
         keys.appendChild(image);
       } else {
         const cap = document.createElement("span");
