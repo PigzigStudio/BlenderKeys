@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c24">
+  <meta name="description" content="KeyHub — คลังคีย์ลัดสำหรับ Blender, CorelDRAW และ Adobe Illustrator">
+  <title>KeyHub V2 — Shortcut Workspace</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/blenderkeys-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-version="v2">
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="KeyHub home">
+      <img src="../assets/images/blenderkeys-mark.svg" alt="">
+      <span>KEYHUB<small>SHORTCUT WORKSPACE</small></span>
+    </a>
+    <nav class="app-switcher" id="appSwitcher" aria-label="เลือกโปรแกรม">
+      <button class="switch-button is-active" data-app-filter="all" type="button" aria-pressed="true">ทั้งหมด</button>
+      <button class="switch-button" data-app-filter="blender" type="button" aria-pressed="false">Blender</button>
+      <button class="switch-button" data-app-filter="coreldraw" type="button" aria-pressed="false">CorelDRAW</button>
+      <button class="switch-button" data-app-filter="illustrator" type="button" aria-pressed="false">Illustrator</button>
+    </nav>
+    <div class="topbar-status"><i></i><span>LOCAL LIBRARY</span></div>
+  </header>
+
+  <main>
+    <section class="hub-view" id="hubView">
+      <section class="welcome-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> CREATIVE TOOLS / QUICK REFERENCE</p>
+          <h1>ทำงานให้ลื่นไหล<br><span>ด้วยคีย์ลัดที่ใช่</span></h1>
+          <p class="welcome-copy">ค้นหาคำสั่งได้ทันที ครบทั้งชื่อเครื่องมือ คำอธิบายภาษาไทย และชุดปุ่มคีย์ลัด</p>
+        </div>
+        <div class="collection-stat">
+          <strong id="grandTotal">—</strong>
+          <span>SHORTCUTS<br>3 APPLICATIONS</span>
+        </div>
+      </section>
+
+      <section class="search-panel" aria-label="ค้นหาคีย์ลัดทั้งหมด">
+        <div class="search-label-row">
+          <label for="globalSearch">ค้นหาคำสั่งหรือคีย์ลัด</label>
+          <span class="search-hint"><kbd>Ctrl</kbd><kbd>K</kbd> หรือ <kbd>/</kbd></span>
+        </div>
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+          <input id="globalSearch" type="search" placeholder="เช่น clipping mask, bevel, Ctrl + 7…" autocomplete="off" spellcheck="false">
+          <button class="clear-button" id="clearGlobal" type="button" aria-label="ล้างคำค้น" hidden>×</button>
+        </div>
+        <div class="search-footer"><span>ค้นหาได้ทั้งภาษาไทยและอังกฤษ</span><span id="globalResultCount">ค้นหาจากทุกโปรแกรม</span></div>
+        <div class="quick-searches" id="quickSearches" aria-label="คำค้นแนะนำ">
+          <span>ลองค้นหา</span>
+          <button type="button" data-query="copy">Copy</button>
+          <button type="button" data-query="align">Align</button>
+          <button type="button" data-query="clipping mask">Clipping Mask</button>
+          <button type="button" data-query="รูปหลายเหลี่ยม">รูปหลายเหลี่ยม</button>
+        </div>
+      </section>
+
+      <section class="global-results" id="globalResults" hidden>
+        <div class="section-title-row">
+          <div><p class="eyebrow">SEARCH RESULTS</p><h2>ผลการค้นหา</h2></div>
+          <span id="globalResultSummary" class="result-summary"></span>
+        </div>
+        <div class="result-list" id="globalResultList"></div>
+        <p class="results-limit" id="resultsLimit" hidden></p>
+      </section>
+
+      <section class="library-section" id="libraries">
+        <div class="section-title-row library-title-row">
+          <div><p class="eyebrow">YOUR TOOLKIT</p><h2>เลือกคลังคำสั่ง</h2></div>
+          <p class="section-note">ข้อมูลแยกตามโปรแกรม<br>พร้อมค้นหาและคัดลอกได้ทันที</p>
+        </div>
+        <div class="app-grid" id="appGrid" aria-live="polite">
+          <p class="loading-note">กำลังโหลดคลังคีย์ลัด…</p>
+        </div>
+      </section>
+      <footer class="hub-footer"><span>KEYHUB V2</span><span>BLENDER · CORELDRAW · ADOBE ILLUSTRATOR</span><span>LOCAL-FIRST REFERENCE</span></footer>
+    </section>
+
+    <section class="library-view" id="libraryView" hidden>
+      <div class="library-toolbar">
+        <button class="back-button" id="backToHub" type="button"><span aria-hidden="true">←</span> คลังทั้งหมด</button>
+        <div class="library-toolbar-right"><span id="libraryEdition">LIBRARY</span><a id="sourceLink" href="#" target="_blank" rel="noopener noreferrer">เอกสารทางการ ↗</a></div>
+      </div>
+      <section class="library-heading">
+        <div><p class="eyebrow" id="libraryEyebrow">SHORTCUT LIBRARY</p><h1 id="libraryTitle">Blender</h1><p id="libraryDescription">ค้นหาคำสั่งและดูคีย์ลัดทั้งหมด</p></div>
+        <div class="library-stats"><strong id="libraryTotal">—</strong><span>SHORTCUTS</span><i></i><strong id="libraryCategories">—</strong><span>CATEGORIES</span></div>
+      </section>
+      <section class="library-search" aria-label="ค้นหาในคลังนี้">
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+          <input id="librarySearch" type="search" placeholder="ค้นหาในคลังนี้…" autocomplete="off" spellcheck="false">
+          <button class="clear-button" id="clearLibrary" type="button" aria-label="ล้างคำค้น" hidden>×</button>
+        </div>
+        <div class="library-search-meta"><span id="libraryResultCount">ทุกคำสั่ง</span><button id="toggleCategories" type="button" aria-expanded="true">ยุบหมวดทั้งหมด −</button></div>
+      </section>
+      <nav class="category-index" id="categoryIndex" aria-label="เลือกหมวดหมู่"></nav>
+      <section class="category-results" id="categoryResults" aria-live="polite"></section>
+      <div class="no-results" id="noResults" hidden><span>⌕</span><h2>ไม่พบคำสั่งที่ตรงกัน</h2><p>ลองเปลี่ยนคำค้น หรือค้นหาด้วยชื่อปุ่มคีย์ลัด</p><button id="resetLibrary" type="button">ล้างคำค้น</button></div>
+      <footer class="library-footer"><span>KEYHUB V2 / <b id="footerAppName">BLENDER</b></span><button id="libraryTop" type="button">กลับขึ้นด้านบน ↑</button><span>THAI + ENGLISH INDEX</span></footer>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

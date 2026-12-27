@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="th" data-theme="system" data-motion="full">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#171d1e"><title>KeyHub V3 — Creative Command Studio</title><link rel="stylesheet" href="./styles.css"><script type="module" src="./app.js"></script></head>
+<body>
+<div class="shell">
+<aside class="rail" aria-label="Application navigation"><a class="brand" href="#command" aria-label="KeyHub Command Center"><span>K</span><b>H</b></a><p class="rail-label">LIBRARIES</p><nav id="appRail" class="app-rail" aria-label="Applications"></nav><div class="rail-bottom"><button id="themeButton" type="button" aria-label="Cycle color theme">◐ Theme</button><button id="motionButton" type="button" aria-pressed="false">Motion: Full</button></div></aside>
+<main class="main">
+<header class="topbar"><div class="identity"><p class="eyebrow">CREATIVE COMMAND STUDIO <span>/ V3</span></p><p id="contextLabel" class="context">COMMAND CENTER</p></div><label class="global-search"><span aria-hidden="true">⌕</span><input id="globalSearch" type="search" placeholder="ค้นหาคีย์ลัด ชื่อคำสั่ง หรือคำอธิบาย..." autocomplete="off" aria-label="ค้นหาคีย์ลัดทุกโปรแกรม"><kbd>Ctrl K</kbd></label></header>
+<section id="commandView" class="command-view"><div class="hero"><div class="hero-copy"><p class="eyebrow">YOUR CREATIVE CONTROL SURFACE</p><h1>Find the key.<br><em>Keep your flow.</em></h1><p>คลังคีย์ลัดสำหรับงานสร้างสรรค์ รวมสามโปรแกรมไว้ในพื้นที่เดียว</p></div><div class="hero-mark" aria-hidden="true">⌘<small>KEY / ACTION / FLOW</small></div></div>
+<div class="section-head"><div><p class="eyebrow">SELECT YOUR TOOL</p><h2>Choose a workspace</h2></div><span id="grandTotal" class="total">— COMMANDS</span></div><div id="appCards" class="app-cards" aria-live="polite"></div>
+<div class="discovery"><div><p class="eyebrow">DISCOVERY / 01</p><h2>Try a command</h2><p>ค้นพบคีย์ลัดใหม่จากคลังทั้งหมด</p></div><button id="randomButton" class="action" type="button">สุ่มคีย์ลัด <span>↗</span></button></div></section>
+<section id="workspaceView" class="workspace" hidden><div class="workspace-head"><div><p id="appEyebrow" class="eyebrow">WORKSPACE / LIBRARY</p><h1 id="appTitle">Library</h1><p id="appStats" class="muted"></p></div><button id="backButton" class="quiet" type="button">← Command Center</button></div>
+<div class="workspace-grid"><aside class="category-panel"><div class="panel-title"><span>CATEGORIES</span><span id="categoryCount">0</span></div><input id="categorySearch" type="search" placeholder="Filter categories" aria-label="กรองหมวดหมู่"><nav id="categoryNav" aria-label="Shortcut categories"></nav></aside>
+<section class="board"><div class="board-head"><div><p class="eyebrow">COMMAND BOARD</p><h2>Shortcuts</h2></div><span id="resultCount" class="muted"></span></div><div id="shortcutBoard" class="shortcut-board" tabindex="-1"></div></section>
+<aside id="inspector" class="inspector" aria-live="polite"><p class="eyebrow">INSPECTOR</p><h2>Select a command</h2><p class="muted">เลือกคีย์ลัดเพื่อดูรายละเอียดและคัดลอก</p></aside></div></section>
+<section id="globalResults" class="global-results" hidden><div class="section-head"><div><p class="eyebrow">GLOBAL SEARCH</p><h2>Matching commands</h2></div><span id="globalCount" class="total"></span></div><div id="globalList" class="global-list"></div></section>
+<div id="toast" class="toast" role="status" aria-live="polite"></div></main></div></body></html>

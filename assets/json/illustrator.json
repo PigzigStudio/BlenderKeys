@@ -1,0 +1,4914 @@
+{
+  "Popular Shortcuts": [
+    {
+      "description": "Undo",
+      "description_thai": "ย้อนกลับการทำงานล่าสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Redo",
+      "description_thai": "ทำซ้ำการกระทำที่ย้อนกลับ",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Cut",
+      "description_thai": "ตัดวัตถุหรือข้อความที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Copy",
+      "description_thai": "คัดลอกสิ่งที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste",
+      "description_thai": "วางจากคลิปบอร์ด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste in Front",
+      "description_thai": "วางไว้ด้านหน้าวัตถุเดิม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste at Back",
+      "description_thai": "วางไว้ด้านหลังวัตถุเดิม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste in Place",
+      "description_thai": "วางตำแหน่งเดิม",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste on All Artboards",
+      "description_thai": "วางตำแหน่งเดียวกันบนทุก Artboard",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Preferences",
+      "description_thai": "เปิดหน้าต่างตั้งค่าโปรแกรม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Keyboard Shortcuts",
+      "description_thai": "เปิดหน้าต่างตั้งค่าคีย์ลัด",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Check Spelling",
+      "description_thai": "ตรวจสอบการสะกดข้อความ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Color Settings",
+      "description_thai": "เปิดการตั้งค่าระบบสี",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Create a document",
+      "description_thai": "สร้างเอกสาร Illustrator ใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open a document",
+      "description_thai": "เปิดเอกสารที่มีอยู่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Place a file",
+      "description_thai": "วางไฟล์ภายนอกลงในเอกสาร",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Close the document",
+      "description_thai": "ปิดเอกสารปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save the document",
+      "description_thai": "บันทึกเอกสารปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open the Save As dialog box",
+      "description_thai": "เปิดหน้าต่างบันทึกเป็น",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Print",
+      "description_thai": "พิมพ์เอกสาร",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Selection tool",
+      "description_thai": "เลือกและย้ายวัตถุ",
+      "shortcut": [
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Direct Selection tool",
+      "description_thai": "เลือกและแก้ไขจุดหรือส่วนของ Path",
+      "shortcut": [
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Pen tool",
+      "description_thai": "วาดเส้น Path ด้วยจุด Anchor",
+      "shortcut": [
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Type tool",
+      "description_thai": "สร้างหรือแก้ไขข้อความ",
+      "shortcut": [
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Rectangle tool",
+      "description_thai": "วาดรูปสี่เหลี่ยม",
+      "shortcut": [
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Eyedropper tool",
+      "description_thai": "ดูดค่าสีหรือลักษณะจากวัตถุ",
+      "shortcut": [
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hand tool",
+      "description_thai": "เลื่อนมุมมองเอกสาร",
+      "shortcut": [
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Temporarily switch to Hand tool",
+      "description_thai": "สลับไปใช้ Hand tool ชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Spacebar",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "ใช้ได้เมื่อไม่ได้อยู่ในโหมดแก้ไขข้อความ"
+    },
+    {
+      "description": "Zoom tool",
+      "description_thai": "ซูมเข้าและออกจากงาน",
+      "shortcut": [
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "View artwork at 100%",
+      "description_thai": "แสดงงานที่ขนาดจริง 100%",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "1",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select all artwork",
+      "description_thai": "เลือกวัตถุทั้งหมดในเอกสาร",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Deselect all artwork",
+      "description_thai": "ยกเลิกการเลือกวัตถุทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Group the selected artwork",
+      "description_thai": "จัดกลุ่มวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Ungroup the selected artwork",
+      "description_thai": "แยกวัตถุออกจากกลุ่ม",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lock the selected artwork",
+      "description_thai": "ล็อกวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "2",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Unlock all locked artwork",
+      "description_thai": "ปลดล็อกวัตถุทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "2",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hide the selected artwork",
+      "description_thai": "ซ่อนวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "3",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show all hidden artworks",
+      "description_thai": "แสดงวัตถุที่ซ่อนไว้ทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "3",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Bring the selection to the front",
+      "description_thai": "นำวัตถุที่เลือกไปไว้หน้าสุด",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Send the selection to the back",
+      "description_thai": "ส่งวัตถุที่เลือกไปไว้หลังสุด",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show or hide all panels",
+      "description_thai": "แสดงหรือซ่อนแผงควบคุมทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Tab",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show or hide guides",
+      "description_thai": "แสดงหรือซ่อนเส้นไกด์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show or hide Smart Guides",
+      "description_thai": "แสดงหรือซ่อน Smart Guides",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fit all artboards in the window",
+      "description_thai": "ปรับมุมมองให้เห็น Artboard ทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "0",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "File & Document": [
+    {
+      "description": "New Document",
+      "description_thai": "สร้างเอกสารใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "New Document from Template",
+      "description_thai": "สร้างเอกสารจากเทมเพลต",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Quick New Document",
+      "description_thai": "สร้างเอกสารใหม่โดยไม่เปิดหน้าต่างตั้งค่า",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open Document",
+      "description_thai": "เปิดไฟล์งาน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Place File",
+      "description_thai": "นำไฟล์ภาพหรือเอกสารเข้ามาวางในงาน",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "File Information",
+      "description_thai": "เปิดข้อมูลของไฟล์งาน",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Document Setup",
+      "description_thai": "ตั้งค่าขนาดและคุณสมบัติเอกสาร",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Browse in Adobe Bridge",
+      "description_thai": "เปิดเรียกดูไฟล์ผ่าน Adobe Bridge",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Close Document",
+      "description_thai": "ปิดเอกสารปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save",
+      "description_thai": "บันทึกเอกสาร",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save As",
+      "description_thai": "บันทึกเป็นไฟล์ใหม่หรือชื่ออื่น",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save a Copy",
+      "description_thai": "บันทึกสำเนาเอกสาร",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save as Script Files",
+      "description_thai": "บันทึกเอกสารเป็นไฟล์สคริปต์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F12",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Export for Screens",
+      "description_thai": "เปิดหน้าต่างส่งออกสำหรับหน้าจอ",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save for Web (Legacy)",
+      "description_thai": "เปิดหน้าต่าง Save for Web รุ่นเดิม",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Package",
+      "description_thai": "รวบรวมไฟล์ที่เกี่ยวข้องเพื่อส่งต่อ",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Print",
+      "description_thai": "เปิดหน้าต่างพิมพ์งาน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Quit Illustrator",
+      "description_thai": "ปิดโปรแกรม Illustrator",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Q",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Tools — Selection & Artboard": [
+    {
+      "description": "Selection Tool",
+      "description_thai": "เลือกและย้ายวัตถุทั้งชิ้น",
+      "shortcut": [
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Direct Selection Tool",
+      "description_thai": "เลือกจุด Anchor และส่วนของเส้น Path",
+      "shortcut": [
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Magic Wand Tool",
+      "description_thai": "เลือกวัตถุที่มีคุณสมบัติคล้ายกัน",
+      "shortcut": [
+        {
+          "key": "Y",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lasso Tool",
+      "description_thai": "ลากครอบเพื่อเลือกจุดหรือวัตถุ",
+      "shortcut": [
+        {
+          "key": "Q",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Artboard Tool",
+      "description_thai": "สร้างและปรับขนาด Artboard",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Perspective Selection Tool",
+      "description_thai": "เลือกและย้ายวัตถุบน Perspective Grid",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Tools — Drawing & Paths": [
+    {
+      "description": "Pen Tool",
+      "description_thai": "วาดเส้น Path ด้วยจุด Anchor",
+      "shortcut": [
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Curvature Tool",
+      "description_thai": "วาดและปรับเส้นโค้งได้ง่าย",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "`",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Add Anchor Point Tool",
+      "description_thai": "เพิ่มจุด Anchor บนเส้น Path",
+      "shortcut": [
+        {
+          "key": "+",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Delete Anchor Point Tool",
+      "description_thai": "ลบจุด Anchor ออกจากเส้น Path",
+      "shortcut": [
+        {
+          "key": "- (Minus)",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Anchor Point Tool",
+      "description_thai": "ปรับจุดมุมและเส้น Handle",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Line Segment Tool",
+      "description_thai": "วาดเส้นตรง",
+      "shortcut": [
+        {
+          "key": "\\",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Rectangle Tool",
+      "description_thai": "วาดสี่เหลี่ยมและสี่เหลี่ยมจัตุรัส",
+      "shortcut": [
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Ellipse Tool",
+      "description_thai": "วาดวงรีและวงกลม",
+      "shortcut": [
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paintbrush Tool",
+      "description_thai": "วาดเส้นด้วยพู่กัน",
+      "shortcut": [
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Pencil Tool",
+      "description_thai": "วาดเส้นอิสระ",
+      "shortcut": [
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Shaper Tool",
+      "description_thai": "วาดรูปทรงแล้วแปลงเป็นวัตถุ",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Blob Brush Tool",
+      "description_thai": "วาดพื้นที่สีให้กลายเป็น Shape",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Eraser Tool",
+      "description_thai": "ลบส่วนของวัตถุหรือเส้น",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Scissors Tool",
+      "description_thai": "ตัด Path ที่ตำแหน่งที่คลิก",
+      "shortcut": [
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Width Tool",
+      "description_thai": "ปรับความหนาของเส้น Path เฉพาะจุด",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Smooth Tool (temporary)",
+      "description_thai": "กด Alt ชั่วคราวเพื่อใช้ Smooth ขณะใช้ Blob Brush",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Type Tool",
+      "description_thai": "สร้างและแก้ไขข้อความบนพื้นที่งาน",
+      "shortcut": [
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Touch Type Tool",
+      "description_thai": "ปรับตำแหน่ง หมุน และย่อขยายตัวอักษรแยกตัว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Perspective Grid Tool",
+      "description_thai": "แสดงและแก้ไขตารางมุมมอง Perspective",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    }
+  ],
+  "Tools — Transform & Effects": [
+    {
+      "description": "Rotate Tool",
+      "description_thai": "หมุนวัตถุ",
+      "shortcut": [
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Reflect Tool",
+      "description_thai": "สะท้อนหรือกลับด้านวัตถุ",
+      "shortcut": [
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Scale Tool",
+      "description_thai": "ปรับขนาดวัตถุ",
+      "shortcut": [
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Warp Tool",
+      "description_thai": "ดัดรูปทรงวัตถุ",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Free Transform Tool",
+      "description_thai": "ปรับขนาด หมุน และบิดวัตถุอย่างอิสระ",
+      "shortcut": [
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Shape Builder Tool",
+      "description_thai": "รวมและตัดพื้นที่ของรูปทรง",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Blend Tool",
+      "description_thai": "สร้างการไล่เปลี่ยนรูปทรงระหว่างวัตถุ",
+      "shortcut": [
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Symbol Sprayer Tool",
+      "description_thai": "พ่น Symbol ลงบนพื้นที่งาน",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Mesh Tool",
+      "description_thai": "สร้างและแก้ไข Gradient Mesh",
+      "shortcut": [
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Gradient Tool",
+      "description_thai": "ปรับทิศทางและสี Gradient",
+      "shortcut": [
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Eyedropper Tool",
+      "description_thai": "ดูดสีและคุณสมบัติจากวัตถุ",
+      "shortcut": [
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Live Paint Bucket Tool",
+      "description_thai": "เติมสีในพื้นที่ Live Paint",
+      "shortcut": [
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Live Paint Selection Tool",
+      "description_thai": "เลือกพื้นที่หรือเส้นใน Live Paint",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Slice Tool",
+      "description_thai": "แบ่งพื้นที่งานสำหรับการส่งออก",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hand Tool",
+      "description_thai": "เลื่อนมุมมองพื้นที่ทำงาน",
+      "shortcut": [
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Zoom Tool",
+      "description_thai": "ซูมพื้นที่งาน",
+      "shortcut": [
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Column Graph Tool",
+      "description_thai": "สร้างกราฟแท่ง",
+      "shortcut": [
+        {
+          "key": "J",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "View & Zoom": [
+    {
+      "description": "Switch Screen Modes",
+      "description_thai": "สลับโหมดการแสดงผลหน้าจอ",
+      "shortcut": [
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "View at 100%",
+      "description_thai": "แสดงงานที่ขนาดจริง 100%",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "1",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Temporary Hand Tool",
+      "description_thai": "กด Spacebar เพื่อเลื่อนมุมมองชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Spacebar",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Temporary Zoom In",
+      "description_thai": "ซูมเข้าชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Spacebar",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Temporary Zoom Out",
+      "description_thai": "ซูมออกชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Spacebar",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show / Hide Bounding Box",
+      "description_thai": "แสดงหรือซ่อนกรอบควบคุมวัตถุ",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hide Unselected Artwork",
+      "description_thai": "ซ่อนวัตถุที่ไม่ได้เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "3",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show / Hide Artboards",
+      "description_thai": "แสดงหรือซ่อนขอบ Artboard",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show / Hide Artboard Rulers",
+      "description_thai": "แสดงหรือซ่อนไม้บรรทัด Artboard",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show Transparency Grid",
+      "description_thai": "แสดงตารางพื้นหลังโปร่งใส",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fit All Artboards",
+      "description_thai": "ปรับมุมมองให้เห็นทุก Artboard",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "0",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Next Document",
+      "description_thai": "ไปยังเอกสารถัดไป",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Previous Document",
+      "description_thai": "ไปยังเอกสารก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Next Document Group",
+      "description_thai": "ไปยังกลุ่มเอกสารถัดไป",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Previous Document Group",
+      "description_thai": "ไปยังกลุ่มเอกสารก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Outline / GPU Preview",
+      "description_thai": "สลับระหว่าง Outline และ GPU Preview",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Y",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "GPU / CPU Preview",
+      "description_thai": "สลับระหว่าง GPU และ CPU Preview",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Overprint Preview",
+      "description_thai": "เปิดมุมมองตัวอย่าง Overprint",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Y",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Pixel Preview",
+      "description_thai": "เปิดมุมมอง Pixel Preview",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Y",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Zoom In",
+      "description_thai": "ซูมเข้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "+",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Zoom Out",
+      "description_thai": "ซูมออก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "-",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show / Hide Guides",
+      "description_thai": "แสดงหรือซ่อนเส้น Guide",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lock Guides",
+      "description_thai": "ล็อกเส้น Guide",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Make Guides",
+      "description_thai": "แปลงวัตถุที่เลือกเป็น Guide",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "5",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Release Guides",
+      "description_thai": "แปลง Guide กลับเป็นวัตถุ",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "5",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show / Hide Smart Guides",
+      "description_thai": "แสดงหรือซ่อน Smart Guides",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show / Hide Perspective Grid",
+      "description_thai": "แสดงหรือซ่อน Perspective Grid",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show Grid",
+      "description_thai": "แสดงหรือซ่อน Grid",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "'",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Snap to Grid",
+      "description_thai": "เปิดหรือปิดการดูดติด Grid",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "'",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Snap to Point",
+      "description_thai": "เปิดหรือปิดการดูดติดจุด Anchor",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "'",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Selection & Object Management": [
+    {
+      "description": "Switch to Last Selection Tool",
+      "description_thai": "สลับไปยังเครื่องมือเลือกที่ใช้ล่าสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "`",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Direct / Group Selection Switch",
+      "description_thai": "กด Alt เพื่อสลับ Direct Selection และ Group Selection",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Add to Selection",
+      "description_thai": "เพิ่มวัตถุเข้า Selection ด้วย Shift-click",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Subtract from Selection",
+      "description_thai": "นำวัตถุออกจาก Selection ด้วย Shift-click",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Magic Wand Subtract",
+      "description_thai": "กด Alt-click เพื่อลบออกจาก Selection ด้วย Magic Wand",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Lasso Add to Selection",
+      "description_thai": "เพิ่ม Selection ด้วยการลาก Lasso",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Lasso Subtract from Selection",
+      "description_thai": "ลบ Selection ด้วยการลาก Lasso",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Lasso Crosshair Cursor",
+      "description_thai": "เปลี่ยนเคอร์เซอร์ Lasso เป็นแบบกากบาท",
+      "shortcut": [
+        {
+          "key": "Caps Lock",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select Artwork on Active Artboard",
+      "description_thai": "เลือกวัตถุทั้งหมดบน Artboard ปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select All",
+      "description_thai": "เลือกวัตถุทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Deselect All",
+      "description_thai": "ยกเลิกการเลือกวัตถุทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Reselect",
+      "description_thai": "เลือกวัตถุชุดล่าสุดที่เพิ่งยกเลิก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select Object Above",
+      "description_thai": "เลือกวัตถุที่อยู่เหนือชิ้นปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select Object Below",
+      "description_thai": "เลือกวัตถุที่อยู่ใต้ชิ้นปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Group",
+      "description_thai": "รวมวัตถุที่เลือกเป็นกลุ่ม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Ungroup",
+      "description_thai": "แยกวัตถุออกจากกลุ่ม",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lock Selection",
+      "description_thai": "ล็อกวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "2",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Unlock All",
+      "description_thai": "ปลดล็อกวัตถุทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "2",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hide Selection",
+      "description_thai": "ซ่อนวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "3",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show All Hidden",
+      "description_thai": "แสดงวัตถุที่ซ่อนทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "3",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lock Other Artwork",
+      "description_thai": "ล็อกวัตถุอื่นที่ไม่ได้เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "2",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Bring to Front",
+      "description_thai": "นำวัตถุขึ้นหน้าสุด",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Bring Forward",
+      "description_thai": "เลื่อนวัตถุขึ้นหนึ่งลำดับ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Send Backward",
+      "description_thai": "เลื่อนวัตถุลงหนึ่งลำดับ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Send to Back",
+      "description_thai": "ส่งวัตถุไปหลังสุด",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Marquee Fully Enclosed Selection",
+      "description_thai": "กด E ขณะลากกรอบเพื่อเลือกเฉพาะวัตถุที่อยู่ภายในกรอบทั้งหมด",
+      "shortcut": [
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Make a Clipping Mask",
+      "description_thai": "สร้าง Clipping Mask โดยใช้วัตถุเวกเตอร์ด้านบนเป็นกรอบบังส่วนที่อยู่นอกขอบ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "7",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "เลือกวัตถุเวกเตอร์ที่จะใช้เป็น Clipping Path ซึ่งต้องอยู่เหนือ Artwork พร้อมเลือก Artwork ที่ต้องการครอบก่อนใช้คำสั่ง"
+    },
+    {
+      "description": "Release a Clipping Mask",
+      "description_thai": "ยกเลิก Clipping Mask เพื่อแสดงวัตถุภายใน Clip Group อีกครั้ง",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "7",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "เลือก Clipping Group ก่อนใช้คำสั่ง Release"
+    }
+  ],
+  "Drawing & Shape Construction": [
+    {
+      "description": "Constrain Shape",
+      "description_thai": "กด Shift ขณะลากเพื่อจำกัดสัดส่วนหรือมุม",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Move Shape While Drawing",
+      "description_thai": "กด Spacebar ค้างขณะลากเพื่อย้ายตำแหน่งรูปทรง",
+      "shortcut": [
+        {
+          "key": "Spacebar",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Draw from Center",
+      "description_thai": "กด Alt ขณะลากเพื่อวาดจากจุดกึ่งกลาง",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Adjust Shape Parameters",
+      "description_thai": "กดลูกศรขึ้นหรือลงระหว่างลากเพื่อเพิ่มหรือลดจำนวนด้าน",
+      "shortcut": [
+        {
+          "key": "Up / Down Arrow",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Keep Star Inner Radius",
+      "description_thai": "กด Ctrl ขณะวาดดาวเพื่อล็อกรัศมีด้านใน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Switch Arc Open / Closed",
+      "description_thai": "กด C ระหว่างวาดเพื่อสลับส่วนโค้งเปิดหรือปิด",
+      "shortcut": [
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Flip Arc",
+      "description_thai": "กด F ระหว่างวาดเพื่อพลิกส่วนโค้ง",
+      "shortcut": [
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Adjust Spiral Winds",
+      "description_thai": "กด Alt ขณะลากเพื่อเพิ่มหรือลดรอบเกลียว",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Adjust Spiral Decay",
+      "description_thai": "กด Ctrl ขณะลากเพื่อปรับอัตราการลดขนาดเกลียว",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Rectangular / Polar Grid Divisions",
+      "description_thai": "ใช้ลูกศรขึ้นลงและซ้ายขวาปรับจำนวนเส้นแบ่งกริดขณะลาก",
+      "shortcut": [
+        {
+          "key": "Arrow Keys",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Blob Brush Increase Size",
+      "description_thai": "เพิ่มขนาดหัวแปรง Blob Brush",
+      "shortcut": [
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Blob Brush Decrease Size",
+      "description_thai": "ลดขนาดหัวแปรง Blob Brush",
+      "shortcut": [
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Constrain Blob Brush",
+      "description_thai": "กด Shift เพื่อจำกัดแนวการวาดแนวนอนหรือแนวตั้ง",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Switch Drawing Modes",
+      "description_thai": "สลับโหมดการวาด",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Path & Anchor Editing": [
+    {
+      "description": "Join Paths",
+      "description_thai": "เชื่อมเส้น Path ที่เลือกเข้าด้วยกัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "J",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Average Anchor Points",
+      "description_thai": "ปรับตำแหน่ง Anchor Points ให้เฉลี่ยร่วมกัน",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "J",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Corner / Smooth Join",
+      "description_thai": "กำหนดจุดเชื่อมให้เป็นมุมหรือเส้นโค้งเรียบ",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "J",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Create Compound Path",
+      "description_thai": "รวม Path ให้เป็น Compound Path",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "8",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Release Compound Path",
+      "description_thai": "แยก Compound Path กลับเป็น Path ปกติ",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "8",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Edit Pattern",
+      "description_thai": "แก้ไข Pattern ที่เลือก",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F8",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Convert Anchor Point",
+      "description_thai": "กด Alt ขณะใช้ Pen Tool เพื่อเปลี่ยนเป็น Convert Anchor Point",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Switch Add / Delete Anchor",
+      "description_thai": "กด Alt เพื่อสลับ Add Anchor และ Delete Anchor",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Pencil to Smooth Tool",
+      "description_thai": "กด Alt เพื่อสลับ Pencil Tool เป็น Smooth Tool",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Move Anchor While Drawing",
+      "description_thai": "กด Spacebar ขณะวาดด้วย Pen Tool เพื่อย้าย Anchor ปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Spacebar",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Knife Straight Cut",
+      "description_thai": "กด Alt ขณะลาก Knife เพื่อตัดเป็นแนวเส้นตรง",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Knife 45 / 90 Degree Cut",
+      "description_thai": "กด Shift + Alt ขณะลาก Knife เพื่อตัดตามมุม",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Shape Builder Remove Region",
+      "description_thai": "กด Alt-click พื้นที่ปิดเพื่อลบส่วนนั้นด้วย Shape Builder",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Shape Builder Merge Marquee",
+      "description_thai": "กด Shift ขณะลากกรอบเพื่อรวมหลาย Path ด้วย Shape Builder",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Blend Objects",
+      "description_thai": "สร้าง Blend ระหว่างวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Finish Blend",
+      "description_thai": "จบการเพิ่มวัตถุเข้า Blend",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Warp Envelope",
+      "description_thai": "บิดวัตถุด้วย Warp Envelope",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Mesh Envelope",
+      "description_thai": "บิดวัตถุด้วย Mesh Envelope",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Object Envelope",
+      "description_thai": "ใช้วัตถุอื่นเป็น Envelope สำหรับบิดรูปทรง",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Transform & Arrange": [
+    {
+      "description": "Set Transform Origin",
+      "description_thai": "กด Alt-click เพื่อกำหนดจุดอ้างอิงและเปิดหน้าต่าง Transform",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Duplicate While Transforming",
+      "description_thai": "กด Alt ขณะลากเพื่อทำสำเนาระหว่าง Transform",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Transform Pattern Independently",
+      "description_thai": "กด ~ ขณะลากเพื่อ Transform Pattern แยกจากวัตถุ",
+      "shortcut": [
+        {
+          "key": "~",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Repeat Transform",
+      "description_thai": "ทำซ้ำการ Transform ล่าสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Object",
+      "description_thai": "ขยับวัตถุตามค่า Keyboard Increment",
+      "shortcut": [
+        {
+          "key": "Arrow Keys",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Large Nudge",
+      "description_thai": "ขยับวัตถุ 10 เท่าของ Keyboard Increment",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Arrow Keys",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Create Artboard",
+      "description_thai": "สร้าง Artboard ใหม่",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    }
+  ],
+  "Fill, Stroke & Color": [
+    {
+      "description": "Toggle Fill / Stroke",
+      "description_thai": "สลับการเลือกแก้ไข Fill และ Stroke",
+      "shortcut": [
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Default Fill and Stroke",
+      "description_thai": "คืนค่า Fill และ Stroke เป็นค่าเริ่มต้น",
+      "shortcut": [
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Swap Fill and Stroke",
+      "description_thai": "สลับสี Fill กับ Stroke",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Gradient Fill Mode",
+      "description_thai": "เลือกโหมดเติมสี Gradient",
+      "shortcut": [
+        {
+          "key": "<",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hide Gradient Annotator",
+      "description_thai": "ซ่อนตัวควบคุม Gradient ขณะใช้ Gradient Tool",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Color Fill Mode",
+      "description_thai": "เลือกโหมดเติมสีแบบ Color",
+      "shortcut": [
+        {
+          "key": " ,",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "No Fill / Stroke",
+      "description_thai": "กำหนด Fill หรือ Stroke เป็นไม่มีสี",
+      "shortcut": [
+        {
+          "key": "/",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Add New Fill",
+      "description_thai": "เพิ่ม Fill ใหม่ใน Appearance",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "/",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Add New Stroke",
+      "description_thai": "เพิ่ม Stroke ใหม่ใน Appearance",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "/",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Reset Gradient to Black & White",
+      "description_thai": "คืนค่า Gradient เป็นขาวดำด้วยการ Ctrl-click ไอคอน Gradient",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Click",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Create Live Paint Group",
+      "description_thai": "สร้าง Live Paint Group ขณะใช้ Live Paint Bucket",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Decrease Bristle Brush Size",
+      "description_thai": "ลดขนาด Bristle Brush",
+      "shortcut": [
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Increase Bristle Brush Size",
+      "description_thai": "เพิ่มขนาด Bristle Brush",
+      "shortcut": [
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Sample Fill / Stroke in Live Paint",
+      "description_thai": "กด Alt-click Live Paint Bucket เพื่อสลับไปดูดสี",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Sample Color from Live Paint Bucket",
+      "description_thai": "กด Alt + Shift แล้วคลิก Live Paint Bucket เพื่อดูดสีจากภาพหรือ Gradient",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Click",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Typography & Text": [
+    {
+      "description": "Move Character",
+      "description_thai": "เลื่อนเคอร์เซอร์ทีละตัวอักษร",
+      "shortcut": [
+        {
+          "key": "Left / Right Arrow",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Move Line",
+      "description_thai": "เลื่อนขึ้นหรือลงทีละบรรทัด",
+      "shortcut": [
+        {
+          "key": "Up / Down Arrow",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Move Word",
+      "description_thai": "เลื่อนเคอร์เซอร์ทีละคำ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Left / Right Arrow",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Move Paragraph",
+      "description_thai": "เลื่อนเคอร์เซอร์ทีละย่อหน้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Up / Down Arrow",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select Word",
+      "description_thai": "เลือกข้อความทีละคำไปทางซ้ายหรือขวา",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Left / Right Arrow",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select Paragraph",
+      "description_thai": "เลือกข้อความทีละย่อหน้า",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Up / Down Arrow",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Extend Text Selection",
+      "description_thai": "ขยาย Selection ของข้อความด้วย Shift-click",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Align Paragraph Left",
+      "description_thai": "จัดย่อหน้าชิดซ้าย",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Align Paragraph Right",
+      "description_thai": "จัดย่อหน้าชิดขวา",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Center Paragraph",
+      "description_thai": "จัดย่อหน้าให้อยู่กึ่งกลาง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Justify Text Left",
+      "description_thai": "จัดข้อความเต็มแนวโดยชิดซ้าย",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "J",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Justify All Lines",
+      "description_thai": "จัดข้อความทุกบรรทัดให้เต็มแนว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Line Composer",
+      "description_thai": "สลับระบบจัดเรียงบรรทัดข้อความ",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Live Paint & Width Profiles": [
+    {
+      "description": "Live Paint Bucket: Opposite Options",
+      "description_thai": "กด Shift เพื่อสลับตัวเลือก Paint Fills และ Paint Strokes",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Fill Adjacent Faces",
+      "description_thai": "ดับเบิลคลิก Live Paint Bucket เพื่อเติมข้ามขอบที่ไม่มี Stroke",
+      "shortcut": [
+        {
+          "key": "Double Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Fill Same Color Faces",
+      "description_thai": "คลิกสามครั้งเพื่อเติมทุกพื้นที่ที่มี Fill เดียวกัน",
+      "shortcut": [
+        {
+          "key": "Triple Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Select Connected Live Paint Faces",
+      "description_thai": "ดับเบิลคลิก Live Paint Selection เพื่อเลือกพื้นที่เชื่อมต่อสีเดียวกัน",
+      "shortcut": [
+        {
+          "key": "Double Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Select All Same Live Paint Faces",
+      "description_thai": "คลิกสามครั้งเพื่อเลือกทุกพื้นที่ที่มี Fill หรือ Stroke เดียวกัน",
+      "shortcut": [
+        {
+          "key": "Triple Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Select Multiple Width Points",
+      "description_thai": "เลือก Width Points หลายจุดด้วย Shift-click",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Click",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Create Non-uniform Width",
+      "description_thai": "กด Alt ขณะลากเพื่อสร้างความกว้างไม่เท่ากัน",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Duplicate Width Point",
+      "description_thai": "กด Alt ขณะลาก Width Point เพื่อทำสำเนา",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Move Multiple Width Points",
+      "description_thai": "กด Shift ขณะลากเพื่อย้าย Width Points หลายจุด",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Drag",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "คีย์นี้ใช้ซ้ำในหลายบริบท ให้ดูชื่อเครื่องมือและสถานะการทำงานประกอบ"
+    },
+    {
+      "description": "Delete Width Points",
+      "description_thai": "ลบ Width Points ที่เลือก",
+      "shortcut": [
+        {
+          "key": "Delete",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Deselect Width Point",
+      "description_thai": "ยกเลิกการเลือก Width Point",
+      "shortcut": [
+        {
+          "key": "Esc",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Function Keys & Panels": [
+    {
+      "description": "Invoke Help",
+      "description_thai": "เปิดหน้าช่วยเหลือของ Illustrator",
+      "shortcut": [
+        {
+          "key": "F1",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Cut",
+      "description_thai": "ตัดสิ่งที่เลือก",
+      "shortcut": [
+        {
+          "key": "F2",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Copy",
+      "description_thai": "คัดลอกสิ่งที่เลือก",
+      "shortcut": [
+        {
+          "key": "F3",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Paste",
+      "description_thai": "วางข้อมูลจากคลิปบอร์ด",
+      "shortcut": [
+        {
+          "key": "F4",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Brushes Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Brushes",
+      "shortcut": [
+        {
+          "key": "F5",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Color Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Color",
+      "shortcut": [
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Layers Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Layers",
+      "shortcut": [
+        {
+          "key": "F7",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Create New Symbol",
+      "description_thai": "สร้าง Symbol ใหม่จากวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "F8",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Info Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Info",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F8",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Gradient Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Gradient",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F9",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Stroke Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Stroke",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F10",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Attributes Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Attributes",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F11",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Revert Document",
+      "description_thai": "ย้อนกลับไฟล์ไปยังสถานะที่บันทึกไว้",
+      "shortcut": [
+        {
+          "key": "F12",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Graphic Styles Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Graphic Styles",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F5",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Appearance Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Appearance",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Align Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Align",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F7",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Transform Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Transform",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F8",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Pathfinder Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Pathfinder",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F9",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Transparency Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Transparency",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F10",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    },
+    {
+      "description": "Show / Hide Symbols Panel",
+      "description_thai": "แสดงหรือซ่อนแผง Symbols",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F11",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "รายการปุ่มฟังก์ชันจากคู่มือ Adobe รุ่นเดิม; อาจแตกต่างตามเวอร์ชันและ Workspace"
+    }
+  ]
+}

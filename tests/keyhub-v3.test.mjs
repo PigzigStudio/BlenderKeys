@@ -1,0 +1,15 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {normalize,validEntries,countShortcuts,search,pickRandom,loadLibrary} from "../v3/core.mjs";
+import {readFileSync} from "node:fs";
+const root=new URL("../",import.meta.url);
+const apps=JSON.parse(readFileSync(new URL("assets/json/apps.json",root),"utf8")).apps;
+const datasets=Object.fromEntries(apps.map(a=>[a.id,JSON.parse(readFileSync(new URL(a.dataset,root),"utf8"))]));
+test("normalizes Thai/Latin and key-token spacing",()=>assert.equal(normalize(" Ctrl ＋ 7 "),"ctrl + 7"));
+test("excludes Blender header records",()=>{const e=validEntries(datasets.blender);assert.equal(e.length,443);assert.ok(e.every(x=>!x.item.header&&x.item.description));});
+test("keeps independent app datasets",()=>{assert.deepEqual(apps.map(a=>a.id),["blender","coreldraw","illustrator"]);assert.deepEqual(apps.map(a=>a.dataset),["assets/json/shortcuts.json","assets/json/coreldraw.json","assets/json/illustrator.json"]);});
+test("counts all three libraries",()=>assert.deepEqual(apps.map(a=>countShortcuts(datasets[a.id])),[443,157,261]));
+test("searches English and Thai across apps",()=>{assert.ok(search(apps,datasets,"clipping mask").some(x=>x.app.id==="illustrator"));assert.ok(search(apps,datasets,"รูปหลายเหลี่ยม").some(x=>x.app.id==="coreldraw"));});
+test("supports app-scoped key search",()=>{assert.ok(search(apps,datasets,"Ctrl + 7","illustrator").length>0);assert.ok(search(apps,datasets,"Ctrl + 7","blender").every(x=>x.app.id==="blender"));});
+test("random discovery excludes headers",()=>{const x=pickRandom(apps,datasets,()=>0);assert.ok(x&&!x.item.header&&x.item.description);});
+test("adapter reads source without rewriting it",async()=>{const before=apps.map(a=>readFileSync(new URL(a.dataset,root)));const data=await loadLibrary();assert.equal(data.apps.length,3);assert.deepEqual(apps.map(a=>readFileSync(new URL(a.dataset,root))),before);});

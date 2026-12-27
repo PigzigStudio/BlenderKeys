@@ -1,0 +1,24 @@
+{
+  "name": "BlenderKeys — Shortcut Atlas",
+  "short_name": "BlenderKeys",
+  "description": "คลังคีย์ลัด Blender พร้อมคำอธิบายภาษาไทยและตัวอย่างการใช้งาน",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171c23",
+  "theme_color": "#171c23",
+  "icons": [
+    {
+      "src": "assets/images/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

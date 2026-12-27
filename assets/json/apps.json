@@ -1,0 +1,31 @@
+{
+  "apps": [
+    {
+      "id": "blender",
+      "name": "Blender",
+      "label": "BLENDER DEFAULT KEYMAP",
+      "dataset": "assets/json/shortcuts.json",
+      "docs": "https://docs.blender.org/manual/en/latest/",
+      "cardLabel": "BLENDER SHORTCUTS",
+      "categories": "blender"
+    },
+    {
+      "id": "coreldraw",
+      "name": "CorelDRAW",
+      "label": "CORELDRAW 2020 DEFAULT KEYMAP",
+      "dataset": "assets/json/coreldraw.json",
+      "docs": "https://product.corel.com/help/CorelDRAW/540111137/Main/EN/Quick-Reference-Card/CorelDRAW-Graphics-Suite-2020-shortcuts.pdf",
+      "cardLabel": "CORELDRAW SHORTCUTS",
+      "categories": "coreldraw"
+    },
+    {
+      "id": "illustrator",
+      "name": "Adobe Illustrator",
+      "label": "ILLUSTRATOR DEFAULT KEYMAP - WINDOWS",
+      "dataset": "assets/json/illustrator.json",
+      "docs": "https://helpx.adobe.com/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html",
+      "cardLabel": "ILLUSTRATOR SHORTCUTS",
+      "categories": "illustrator"
+    }
+  ]
+}

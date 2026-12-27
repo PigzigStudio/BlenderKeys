@@ -1,0 +1,13 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+const base=new URL("../",import.meta.url);
+const html=readFileSync(new URL("v3/index.html",base),"utf8");
+const app=readFileSync(new URL("v3/app.js",base),"utf8");
+const css=readFileSync(new URL("v3/styles.css",base),"utf8");
+test("V3 has semantic app navigation and main landmark",()=>{assert.match(html,/<main\b/);assert.match(html,/aria-label="Applications"/);assert.match(html,/id="appRail"/);});
+test("category navigation and board are separate",()=>{assert.match(html,/id="categoryNav"/);assert.match(html,/id="shortcutBoard"/);assert.match(css,/\.category-panel/);});
+test("app switching and global search are wired",()=>{assert.match(app,/appRail/);assert.match(app,/globalSearch/);});
+test("copy key and copy name are distinct",()=>{assert.match(app,/Copy key/);assert.match(app,/Copy name/);assert.match(app,/navigator\.clipboard/);});
+test("theme, reduced motion and discovery are wired",()=>{assert.match(app,/themeButton/);assert.match(app,/motionButton/);assert.match(app,/pickRandom/);assert.match(css,/prefers-reduced-motion/);});
+test("responsive tablet and mobile layouts exist",()=>{assert.match(css,/@media\(max-width:1100px\)/);assert.match(css,/@media\(max-width:700px\)/);});
