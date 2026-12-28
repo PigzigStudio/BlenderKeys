@@ -4,6 +4,7 @@ const path = require("node:path");
 
 const root = path.resolve(__dirname, "..");
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const labHtml = fs.readFileSync(path.join(root, "lab/index.html"), "utf8");
 const checkerPath = path.join(root, "assets/scripts/cache-refresh.js");
 const workerPath = path.join(root, "sw.js");
 assert.ok(fs.existsSync(checkerPath), "the automatic cache refresh checker must exist");
@@ -11,11 +12,11 @@ assert.ok(fs.existsSync(workerPath), "the cache-aware service worker must exist"
 const checker = fs.readFileSync(checkerPath, "utf8");
 const worker = fs.readFileSync(workerPath, "utf8");
 
-const releaseVersion = html.match(/data-app-version="([^"]+)"/)?.[1];
-assert.ok(releaseVersion, "HTML must expose a release version");
-assert.ok(html.includes(`styles.css?v=${releaseVersion}`), "CSS must use the current release version");
-assert.ok(html.includes(`scripts.js?v=${releaseVersion}`), "application JavaScript must use the current release version");
-assert.ok(html.includes(`cache-refresh.js?v=${releaseVersion}`), "the refresh checker must use the current release version");
+assert.match(html, /<meta http-equiv="refresh" content="0; url=\.\/lab\/">/i, "the root page must redirect to KeyHub Lab");
+assert.match(html, /location\.replace\('\.\/lab\/' \+ location\.search \+ location\.hash\)/, "the redirect must preserve query and hash while keeping the Pages subpath relative");
+const labStylesVersion = labHtml.match(/href="\.\/styles\.css\?v=(\d+)"/)?.[1];
+assert.equal(labStylesVersion, "30", "Lab CSS must use cache-busted version 30");
+assert.ok(labHtml.includes(`./app.js?v=${labStylesVersion}`), "Lab JavaScript must use the same cache-busted version");
 assert.match(checker, /navigator\.serviceWorker\.register\(["']\.\/sw\.js["']/, "the refresh checker must register the service worker");
 assert.match(checker, /cache:\s*["']no-store["']/, "version checks must bypass the browser HTTP cache");
 assert.match(checker, /setInterval\(checkForUpdate/, "open tabs must periodically check for a new release");

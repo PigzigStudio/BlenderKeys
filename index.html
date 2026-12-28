@@ -1,126 +1,18 @@
 <!doctype html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171c23">
-  <meta name="msapplication-TileColor" content="#171c23">
-  <meta name="description" content="KeyHub — ศูนย์รวมคลังคีย์ลัดสำหรับโปรแกรมสร้างสรรค์ ค้นหาและเรียนรู้ได้ในที่เดียว">
-  <title>KeyHub — Shortcut Library</title>
-  <link rel="icon" type="image/svg+xml" href="assets/images/blenderkeys-mark.svg">
-  <link rel="icon" type="image/png" sizes="48x48" href="assets/images/favicon-48.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
-  <link rel="shortcut icon" href="assets/images/favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon-180.png">
-  <link rel="manifest" href="assets/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261228-hoverfix1">
+  <meta http-equiv="refresh" content="0; url=./lab/">
+  <meta name="theme-color" content="#20262d">
+  <meta name="description" content="KeyHub Lab — Shortcut Library & 3D Studio">
+  <title>KeyHub Lab — Shortcut Studio</title>
+  <link rel="canonical" href="./lab/">
+  <script>
+    location.replace('./lab/' + location.search + location.hash);
+  </script>
 </head>
 <body>
-  <div class="app-frame">
-    <aside class="sidebar" aria-label="Main navigation">
-      <a class="brand" href="#hub" aria-label="KeyHub home">
-        <span class="brand-mark" aria-hidden="true"><img src="assets/images/blenderkeys-mark.svg" alt=""></span>
-        <span class="brand-copy"><strong>KEYHUB</strong><small>SHORTCUT LIBRARY</small></span>
-      </a>
-      <div class="sidebar-label">APPLICATIONS</div>
-      <nav id="appNav" class="app-nav" aria-label="Application libraries">
-        <button class="app-nav-item active" type="button" data-app-target="" aria-current="page"><span class="app-nav-mark app-nav-all">✦</span><span>All libraries</span></button>
-        <button class="app-nav-item" type="button" data-app-target="blender"><span class="app-nav-mark app-nav-blender">B</span><span>Blender</span></button>
-        <button class="app-nav-item" type="button" data-app-target="coreldraw"><span class="app-nav-mark app-nav-coreldraw">C</span><span>CorelDRAW</span></button>
-        <button class="app-nav-item" type="button" data-app-target="illustrator"><span class="app-nav-mark app-nav-illustrator">Ai</span><span>Illustrator</span></button>
-      </nav>
-      <div id="categoryNavLabel" class="sidebar-label category-nav-label">CATEGORIES</div>
-      <nav id="categoryNav" class="category-nav" aria-label="Shortcut categories"></nav>
-      <div class="sidebar-bottom">
-        <span class="status-dot"></span>
-        <span>LOCAL REFERENCE LIBRARY</span>
-      </div>
-    </aside>
-    <main class="main-panel">
-      <header class="topbar">
-        <a id="hubHomeLink" class="hub-home-link" href="#hub" aria-label="กลับไปหน้าแรก KeyHub"><span aria-hidden="true">←</span><span>กลับหน้าแรก</span></a>
-        <div class="breadcrumb"><span>KEYHUB</span><i>/</i><strong id="breadcrumbCurrent">HUB</strong></div>
-        <div class="topbar-right"><label class="app-switcher-label" for="appSelector">LIBRARY</label><select id="appSelector" class="app-selector" aria-label="เลือกคลังคีย์ลัด"><option value="">All applications</option><option value="blender">Blender</option><option value="coreldraw">CorelDRAW</option><option value="illustrator">Adobe Illustrator</option></select><a id="versionTag" class="version-tag" href="#hub">EXPLORE LIBRARIES</a><span class="topbar-dot"></span><span class="topbar-caption">QUICK REFERENCE</span></div>
-      </header>
-      <section class="hub-landing" id="hub" aria-labelledby="hubTitle">
-        <div class="hub-kicker"><span></span> ONE PLACE · EVERY WORKFLOW</div>
-        <div class="hub-heading">
-          <div><h1 id="hubTitle">Shortcut <em>Hub</em></h1><p>ศูนย์รวมคีย์ลัดของโปรแกรมสร้างสรรค์ เลือกโปรแกรมเพื่อค้นหา เรียนรู้ และทำงานได้เร็วขึ้น</p></div>
-          <div class="hub-total"><strong id="hubShortcutTotal">—</strong><span>SHORTCUTS<br>ACROSS ALL LIBRARIES</span></div>
-        </div>
-        <div id="appLibraryGrid" class="app-library-grid" aria-live="polite"><div class="loading-state">กำลังโหลดคลังคีย์ลัด…</div></div>
-        <div class="hub-footnote"><span>THAI EXPLANATIONS</span><i></i><span>SEARCHABLE LIBRARIES</span><i></i><span>APP-SPECIFIC SHORTCUTS</span></div>
-      </section>
-      <section class="page-intro hero-landing" id="home">
-        <div class="hero-photo" aria-hidden="true">
-          <img src="assets/images/hero-abstract-orange.jpg" alt="" fetchpriority="high">
-          <span class="hero-photo-shade"></span>
-          <span class="hero-photo-grid"></span>
-          <span id="heroKeyG" class="hero-floating-key hero-key-g">G <small>MOVE</small></span>
-          <span id="heroKeyR" class="hero-floating-key hero-key-r">R <small>ROTATE</small></span>
-          <span id="heroKeyS" class="hero-floating-key hero-key-s">S <small>SCALE</small></span>
-          <span class="hero-art-note">3D CREATION · MADE SIMPLE</span>
-        </div>
-        <div class="intro-copy">
-          <div class="eyebrow"><span class="eyebrow-marker"></span><strong id="heroEyebrow">YOUR BLENDER WORKFLOW COMPANION</strong></div>
-          <h1 id="heroTitle">ทำงานไวขึ้น<br><em>ด้วยคีย์ลัดที่ใช่</em></h1>
-          <p id="heroDescription">คลังคีย์ลัด Blender ที่ค้นหาได้ทันที พร้อมคำอธิบายภาษาไทยและภาพสัญลักษณ์ที่เข้าใจง่าย</p>
-          <div class="hero-actions">
-            <a class="hero-cta hero-cta-primary" href="#searchInput">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
-              ค้นหาคีย์ลัด
-              <span aria-hidden="true">↗</span>
-            </a>
-            <a class="hero-cta hero-cta-secondary" href="#library">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>
-              ดูคลังทั้งหมด
-            </a>
-          </div>
-          <div class="hero-meta">
-            <span><i></i> <b id="heroCategoryCount">39</b> หมวดหมู่</span>
-            <span class="hero-meta-divider"></span>
-            <span><b id="heroShortcutCount">384</b> คีย์ลัด</span>
-            <span class="hero-meta-note">ค้นหาได้ทั้งไทยและอังกฤษ</span>
-          </div>
-        </div>
-      </section>
-      <section id="mouseLegend" class="mouse-legend" aria-label="Mouse icon legend">
-        <div class="mouse-legend-heading"><span class="section-kicker">MOUSE ACTION GUIDE</span><h2>สัญลักษณ์เมาส์</h2><p>ดูความหมายของไอคอนเมาส์ก่อนอ่านคีย์ลัด</p></div>
-        <div class="mouse-legend-items">
-          <div class="mouse-legend-item" data-icon="assets/icon/LMB_1.svg" data-label="LMB — คลิกปุ่มซ้าย"><img src="assets/icon/LMB_1.svg" alt=""><span><strong>คลิกซ้าย</strong><small>Left Mouse Button · LMB</small></span></div>
-          <div class="mouse-legend-item" data-icon="assets/icon/MMB_1.svg" data-label="MMB — คลิกปุ่มกลาง"><img src="assets/icon/MMB_1.svg" alt=""><span><strong>คลิกปุ่มกลาง / หมุนล้อ</strong><small>Middle Mouse Button · MMB</small></span></div>
-          <div class="mouse-legend-item" data-icon="assets/icon/RMB_1.svg" data-label="RMB — คลิกปุ่มขวา"><img src="assets/icon/RMB_1.svg" alt=""><span><strong>คลิกขวา</strong><small>Right Mouse Button · RMB</small></span></div>
-          <div class="mouse-legend-item" data-icon="assets/icon/Drag_1.svg" data-label="ลากเมาส์อย่างเดียว"><img src="assets/icon/Drag_1.svg" alt=""><span><strong>ลากเมาส์อย่างเดียว</strong><small>DRAG ONLY · NO BUTTON</small></span></div>
-          <div class="mouse-legend-item" data-icon="assets/icon/LMB_2.svg" data-label="LMB — กดปุ่มซ้ายค้างแล้วลาก"><img src="assets/icon/LMB_2.svg" alt=""><span><strong>กดปุ่มซ้ายค้างแล้วลาก</strong><small>LMB + DRAG</small></span></div>
-          <div class="mouse-legend-item" data-icon="assets/icon/RMB_2.svg" data-label="RMB + Drag — คลิกขวาค้างแล้วลาก"><img src="assets/icon/RMB_2.svg" alt=""><span><strong>คลิกขวาค้างแล้วลาก</strong><small>RMB + DRAG</small></span></div>
-        </div>
-      </section>
-      <section class="search-panel" aria-label="Shortcut search">
-        <div class="search-heading"><div><span class="section-kicker">FIND YOUR COMMAND</span><h2>Shortcut finder</h2></div><span id="resultCount" class="result-count">Loading library…</span></div>
-        <label class="search-box" for="searchInput">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
-          <input id="searchInput" type="search" placeholder="ค้นหาชื่อคำสั่ง คำอธิบาย หรือปุ่มคีย์ลัด…" autocomplete="off">
-          <kbd class="search-hint">/</kbd>
-          <button id="clearSearch" class="clear-search" type="button" aria-label="Clear search" hidden>×</button>
-        </label>
-        <div class="search-footer"><span>TIP: SEARCH IN ENGLISH, THAI OR KEY COMBINATIONS</span><button id="toggleAll" type="button">COLLAPSE ALL <span>−</span></button></div>
-      </section>
-      <section class="library-section" id="library">
-        <div class="library-heading"><div><span class="section-kicker">EXPLORE THE LIBRARY</span><h2>All shortcuts <span id="categoryCount">—</span></h2></div><div class="view-label"><span></span> CATEGORY VIEW</div></div>
-        <div id="shortcutGrid" class="shortcut-grid" aria-live="polite">
-          <div class="loading-state">Preparing your shortcut library…</div>
-        </div>
-        <div id="emptyState" class="empty-state" hidden><span class="empty-icon">⌕</span><h3>No shortcuts found</h3><p>ลองค้นหาด้วยคำอื่นหรือชื่อหมวดหมู่</p><button id="resetSearch" type="button">CLEAR SEARCH</button></div>
-      </section>
-      <footer class="page-footer"><span>KEYHUB <b>•</b> SHORTCUT LIBRARY</span><span>VISUAL: <a id="heroCredit" href="https://unsplash.com/fr/photos/une-photo-dun-objet-noir-et-orange-Y7jY9iblRKM" target="_blank" rel="noopener noreferrer">MILAD FAKURIAN / UNSPLASH</a></span></footer>
-    </main>
-    <button id="backToTop" class="back-to-top" type="button" aria-label="กลับไปด้านบน" title="กลับไปด้านบน">↑</button>
-  </div>
-  <script src="assets/scripts/cache-refresh.js?v=20261228-hoverfix1" data-app-version="20261228-hoverfix1"></script>
-  <script src="assets/scripts/scripts.js?v=20261228-hoverfix1"></script>
+  <p>กำลังเปิด KeyHub Lab… <a href="./lab/">เปิด KeyHub Lab</a></p>
 </body>
 </html>
