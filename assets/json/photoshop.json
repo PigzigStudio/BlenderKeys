@@ -1,0 +1,3472 @@
+{
+  "Popular Shortcuts": [
+    {
+      "description": "Undo",
+      "description_thai": "ย้อนกลับการทำงานล่าสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Redo",
+      "description_thai": "ทำซ้ำคำสั่งที่ย้อนกลับ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Free Transform",
+      "description_thai": "ปรับขนาด หมุน และบิดวัตถุ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "New Layer via Copy",
+      "description_thai": "คัดลอกเป็นเลเยอร์ใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "J",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "New Layer",
+      "description_thai": "สร้างเลเยอร์ใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Deselect",
+      "description_thai": "ยกเลิกการเลือกพื้นที่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select All",
+      "description_thai": "เลือกทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Invert Selection",
+      "description_thai": "กลับด้านพื้นที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fill with Foreground",
+      "description_thai": "เติมสีด้านหน้า",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fill with Background",
+      "description_thai": "เติมสีด้านหลัง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fit on Screen",
+      "description_thai": "ซูมให้พอดีหน้าจอ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "0",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "100% Actual Pixels",
+      "description_thai": "ดูขนาดจริง 100%",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "1",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save",
+      "description_thai": "บันทึกไฟล์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save As",
+      "description_thai": "บันทึกไฟล์เป็นชื่อใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Merge Visible",
+      "description_thai": "รวมเลเยอร์ที่มองเห็น",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Stamp Visible",
+      "description_thai": "รวมทุกเลเยอร์เป็นเลเยอร์ใหม่ด้านบน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Levels",
+      "description_thai": "ปรับระดับแสง Levels",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Curves",
+      "description_thai": "ปรับเส้นโค้งแสง Curves",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hue/Saturation",
+      "description_thai": "ปรับสีและความอิ่มตัว",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Layers Panel",
+      "description_thai": "เปิด/ปิดหน้าต่างเลเยอร์",
+      "shortcut": [
+        {
+          "key": "F7",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Tools Selection": [
+    {
+      "description": "Move Tool",
+      "description_thai": "เครื่องมือย้ายวัตถุ",
+      "shortcut": [
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Marquee Tool",
+      "description_thai": "เลือกพื้นที่สี่เหลี่ยม/วงรี",
+      "shortcut": [
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lasso Tool",
+      "description_thai": "เลือกพื้นที่อิสระ",
+      "shortcut": [
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Object / Quick Selection / Magic Wand",
+      "description_thai": "เลือกวัตถุและ Magic Wand",
+      "shortcut": [
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Crop Tool",
+      "description_thai": "ครอบตัดภาพ",
+      "shortcut": [
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Frame Tool",
+      "description_thai": "สร้างกรอบรูป Frame",
+      "shortcut": [
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Eyedropper Tool",
+      "description_thai": "ดูดสีจากภาพ",
+      "shortcut": [
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Spot Healing Brush",
+      "description_thai": "ลบจุดและริ้วรอย",
+      "shortcut": [
+        {
+          "key": "J",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Brush Tool",
+      "description_thai": "พู่กันระบายสี",
+      "shortcut": [
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Clone Stamp Tool",
+      "description_thai": "คัดลอกพื้นผิวภาพ",
+      "shortcut": [
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "History Brush Tool",
+      "description_thai": "ระบายย้อนประวัติ",
+      "shortcut": [
+        {
+          "key": "Y",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Eraser Tool",
+      "description_thai": "ยางลบ",
+      "shortcut": [
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Gradient / Paint Bucket",
+      "description_thai": "ไล่สี / ถังสี",
+      "shortcut": [
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Dodge / Burn / Sponge",
+      "description_thai": "เพิ่มแสง / ลดแสง / ซับสี",
+      "shortcut": [
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Pen Tool",
+      "description_thai": "ปากกาวาดเส้น Path",
+      "shortcut": [
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Type Tool",
+      "description_thai": "พิมพ์ข้อความ",
+      "shortcut": [
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Path Selection / Direct Selection",
+      "description_thai": "เลือกเส้น Path และจุด Anchor",
+      "shortcut": [
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Shape Tool",
+      "description_thai": "วาดรูปทรงเวกเตอร์",
+      "shortcut": [
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hand Tool",
+      "description_thai": "เลื่อนมุมมองภาพ",
+      "shortcut": [
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Rotate View Tool",
+      "description_thai": "หมุนมุมมองแคนวาส",
+      "shortcut": [
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Zoom Tool",
+      "description_thai": "เครื่องมือซูม",
+      "shortcut": [
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Default Colors (B/W)",
+      "description_thai": "รีเซ็ตสีหน้า/หลังเป็นขาวดำ",
+      "shortcut": [
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Swap Foreground/Background",
+      "description_thai": "สลับสีหน้าและสีหลัง",
+      "shortcut": [
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Quick Mask Mode",
+      "description_thai": "สลับโหมด Quick Mask",
+      "shortcut": [
+        {
+          "key": "Q",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Change Screen Mode",
+      "description_thai": "สลับโหมดเต็มจอ",
+      "shortcut": [
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "File Operations": [
+    {
+      "description": "New Document",
+      "description_thai": "สร้างเอกสารใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open",
+      "description_thai": "เปิดไฟล์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open in Camera Raw / Browse in Bridge",
+      "description_thai": "เปิด Bridge",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Close",
+      "description_thai": "ปิดไฟล์ปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Close All",
+      "description_thai": "ปิดทุกไฟล์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save",
+      "description_thai": "บันทึกไฟล์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save As",
+      "description_thai": "บันทึกไฟล์เป็น...",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save for Web (Legacy)",
+      "description_thai": "บันทึกสำหรับเว็บ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Export As",
+      "description_thai": "ส่งออกภาพ Export As",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Revert",
+      "description_thai": "คืนค่าภาพที่บันทึกไว้ล่าสุด",
+      "shortcut": [
+        {
+          "key": "F12",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Print",
+      "description_thai": "พิมพ์เอกสาร",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Exit",
+      "description_thai": "ออกจาก Photoshop",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Q",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Edit & History": [
+    {
+      "description": "Undo",
+      "description_thai": "ย้อนกลับการทำงาน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Redo",
+      "description_thai": "ทำซ้ำ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Last State",
+      "description_thai": "สลับก่อน/หลังล่าสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Cut",
+      "description_thai": "ตัด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Copy",
+      "description_thai": "คัดลอก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Copy Merged",
+      "description_thai": "คัดลอกรวมทุกเลเยอร์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste",
+      "description_thai": "วาง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste in Place",
+      "description_thai": "วางในตำแหน่งเดิม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste Into",
+      "description_thai": "วางในพื้นที่ Selection",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Free Transform",
+      "description_thai": "ปรับขนาดและหมุนอิสระ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Transform Again",
+      "description_thai": "ทำซ้ำการ Transform",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fill Dialog",
+      "description_thai": "เปิดหน้าต่างเติมสี Fill",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F5",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Content-Aware Fill",
+      "description_thai": "เติมเนื้อหาอัตโนมัติ",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Color Settings",
+      "description_thai": "ตั้งค่าสี Color Settings",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Keyboard Shortcuts",
+      "description_thai": "ตั้งค่าคีย์ลัด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Preferences (General)",
+      "description_thai": "ตั้งค่าโปรแกรม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Layers & Masks": [
+    {
+      "description": "New Layer",
+      "description_thai": "สร้างเลเยอร์ใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "New Layer via Copy",
+      "description_thai": "สร้างเลเยอร์จากการคัดลอก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "J",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "New Layer via Cut",
+      "description_thai": "สร้างเลเยอร์จากการตัด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "J",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Group Layers",
+      "description_thai": "รวมเลเยอร์เป็นกลุ่ม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Ungroup Layers",
+      "description_thai": "แยกกลุ่มเลเยอร์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Create/Release Clipping Mask",
+      "description_thai": "สร้าง/ยกเลิก Clipping Mask",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Merge Down / Selected",
+      "description_thai": "รวมเลเยอร์ลงด้านล่าง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Merge Visible",
+      "description_thai": "รวมเลเยอร์ที่มองเห็น",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Stamp Visible Layers",
+      "description_thai": "รวมเป็นเลเยอร์ใหม่ด้านบน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Bring Layer Forward",
+      "description_thai": "เลื่อนเลเยอร์ขึ้น 1 ชั้น",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Send Layer Backward",
+      "description_thai": "เลื่อนเลเยอร์ลง 1 ชั้น",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Bring Layer to Front",
+      "description_thai": "ย้ายเลเยอร์ไว้บนสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Send Layer to Back",
+      "description_thai": "ย้ายเลเยอร์ไว้ล่างสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select All Layers",
+      "description_thai": "เลือกเลเยอร์ทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show/Hide Extras",
+      "description_thai": "ซ่อน/แสดงเส้นไกด์และ Selection",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Mask Load Selection",
+      "description_thai": "โหลด Mask เป็น Selection",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "LMB",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Invert Mask",
+      "description_thai": "กลับด้านสี Mask",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Selections": [
+    {
+      "description": "Select All",
+      "description_thai": "เลือกพื้นที่ทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Deselect",
+      "description_thai": "ยกเลิกการเลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Reselect",
+      "description_thai": "เลือกพื้นที่เดิมอีกครั้ง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Inverse Selection",
+      "description_thai": "กลับด้านพื้นที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select and Mask",
+      "description_thai": "ปรับขอบพื้นที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Feather Selection",
+      "description_thai": "ทำให้ขอบฟุ้ง Feather",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select All Layers",
+      "description_thai": "เลือกเลเยอร์ทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Create Path Selection",
+      "description_thai": "เปลี่ยน Path เป็น Selection",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Enter",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fill Foreground",
+      "description_thai": "เติมสี Foreground ใน Selection",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fill Background",
+      "description_thai": "เติมสี Background ใน Selection",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Image & Adjustments": [
+    {
+      "description": "Levels",
+      "description_thai": "ปรับ Levels",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Curves",
+      "description_thai": "ปรับ Curves",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hue/Saturation",
+      "description_thai": "ปรับ Hue/Saturation",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Color Balance",
+      "description_thai": "ปรับสมดุลสี",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Black & White",
+      "description_thai": "แปลงเป็นขาวดำ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Desaturate",
+      "description_thai": "ลดความอิ่มสีเป็นเทา",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Invert Colors",
+      "description_thai": "กลับด้านสี Invert",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Auto Tone",
+      "description_thai": "ปรับโทนอัตโนมัติ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Auto Contrast",
+      "description_thai": "ปรับคอนทราสต์อัตโนมัติ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Auto Color",
+      "description_thai": "ปรับสีอัตโนมัติ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Image Size",
+      "description_thai": "ปรับขนาดภาพ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Canvas Size",
+      "description_thai": "ปรับขนาดแคนวาส",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Brush & Painting": [
+    {
+      "description": "Decrease Brush Size",
+      "description_thai": "ลดขนาดหัวแปรง",
+      "shortcut": [
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Increase Brush Size",
+      "description_thai": "เพิ่มขนาดหัวแปรง",
+      "shortcut": [
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Decrease Brush Hardness",
+      "description_thai": "ลดความคมหัวแปรง",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Increase Brush Hardness",
+      "description_thai": "เพิ่มความคมหัวแปรง",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Brush Settings Panel",
+      "description_thai": "เปิดหน้าต่างตั้งค่าแปรง",
+      "shortcut": [
+        {
+          "key": "F5",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fill with Foreground",
+      "description_thai": "เติมสีหน้า",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fill with Background",
+      "description_thai": "เติมสีหลัง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Preserve Transparency Fill (FG)",
+      "description_thai": "เติมสีหน้าเฉพาะส่วนที่มีพิกเซล",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Preserve Transparency Fill (BG)",
+      "description_thai": "เติมสีหลังเฉพาะส่วนที่มีพิกเซล",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Next / Previous Brush",
+      "description_thai": "เปลี่ยนหัวแปรงถัดไป/ก่อนหน้า",
+      "shortcut": [
+        {
+          "key": ".",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "/",
+          "class": "key-combine"
+        },
+        {
+          "key": ",",
+          "class": "key-combine"
+        }
+      ]
+    }
+  ],
+  "View & Navigation": [
+    {
+      "description": "Zoom In",
+      "description_thai": "ซูมเข้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        }
+      ]
+    },
+    {
+      "description": "Zoom Out",
+      "description_thai": "ซูมออก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "-",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Fit on Screen",
+      "description_thai": "พอดีหน้าจอ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "0",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "100% View",
+      "description_thai": "ดูขนาดจริง 100%",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "1",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show/Hide Rulers",
+      "description_thai": "แสดง/ซ่อนไม้บรรทัด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show/Hide Grid",
+      "description_thai": "แสดง/ซ่อนเส้นกริด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "'",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show/Hide Guides",
+      "description_thai": "แสดง/ซ่อนเส้นไกด์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lock Guides",
+      "description_thai": "ล็อกเส้นไกด์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Snap On/Off",
+      "description_thai": "เปิด/ปิดการดูดติด Snap",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Proof Colors",
+      "description_thai": "ดูสีจำลองการพิมพ์ CMYK",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Y",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Gamut Warning",
+      "description_thai": "เตือนสีเกินขอบเขตพิมพ์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Y",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hide Panels",
+      "description_thai": "ซ่อน/แสดงแผงเครื่องมือ",
+      "shortcut": [
+        {
+          "key": "Tab",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Cycle Screen Mode",
+      "description_thai": "สลับโหมดหน้าจอ",
+      "shortcut": [
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Type & Text": [
+    {
+      "description": "Commit Text Edit",
+      "description_thai": "ยืนยันการแก้ไขข้อความ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Enter",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Increase Font Size",
+      "description_thai": "เพิ่มขนาดตัวอักษร",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ">",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Decrease Font Size",
+      "description_thai": "ลดขนาดตัวอักษร",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "<",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Align Left",
+      "description_thai": "จัดชิดซ้าย",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Align Center",
+      "description_thai": "จัดกึ่งกลาง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Align Right",
+      "description_thai": "จัดชิดขวา",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "All Caps",
+      "description_thai": "ตัวพิมพ์ใหญ่ทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Small Caps",
+      "description_thai": "ตัวพิมพ์ใหญ่ขนาดเล็ก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Faux Bold",
+      "description_thai": "ตัวหนา",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Faux Italic",
+      "description_thai": "ตัวเอียง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Underline",
+      "description_thai": "ขีดเส้นใต้",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Blending Modes": [
+    {
+      "description": "Normal",
+      "description_thai": "โหมดปกติ",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Dissolve",
+      "description_thai": "โหมด Dissolve",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Darken",
+      "description_thai": "โหมด Darken",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Multiply",
+      "description_thai": "โหมด Multiply",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Color Burn",
+      "description_thai": "โหมด Color Burn",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lighten",
+      "description_thai": "โหมด Lighten",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Screen",
+      "description_thai": "โหมด Screen",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Color Dodge",
+      "description_thai": "โหมด Color Dodge",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Overlay",
+      "description_thai": "โหมด Overlay",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Soft Light",
+      "description_thai": "โหมด Soft Light",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hard Light",
+      "description_thai": "โหมด Hard Light",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Difference",
+      "description_thai": "โหมด Difference",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hue",
+      "description_thai": "โหมด Hue",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Color",
+      "description_thai": "โหมด Color",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Luminosity",
+      "description_thai": "โหมด Luminosity",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Y",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Filters & Panels": [
+    {
+      "description": "Repeat Last Filter",
+      "description_thai": "ใช้ฟิลเตอร์ล่าสุดซ้ำ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Camera Raw Filter",
+      "description_thai": "เปิด Camera Raw Filter",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Liquify",
+      "description_thai": "เปิดฟิลเตอร์ Liquify",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lens Correction",
+      "description_thai": "แก้ความบิดเลนส์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Vanishing Point",
+      "description_thai": "เปิด Vanishing Point",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Color Panel",
+      "description_thai": "เปิด/ปิดแผงสี",
+      "shortcut": [
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Layers Panel",
+      "description_thai": "เปิด/ปิดแผงเลเยอร์",
+      "shortcut": [
+        {
+          "key": "F7",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Info Panel",
+      "description_thai": "เปิด/ปิดแผงข้อมูล",
+      "shortcut": [
+        {
+          "key": "F8",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Actions Panel",
+      "description_thai": "เปิด/ปิดแผง Actions",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F9",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Brush Settings Panel",
+      "description_thai": "เปิด/ปิดแผงตั้งค่าแปรง",
+      "shortcut": [
+        {
+          "key": "F5",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ]
+}

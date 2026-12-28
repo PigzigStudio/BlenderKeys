@@ -26,6 +26,15 @@
       "docs": "https://helpx.adobe.com/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html",
       "cardLabel": "ILLUSTRATOR SHORTCUTS",
       "categories": "illustrator"
+    },
+    {
+      "id": "photoshop",
+      "name": "Adobe Photoshop",
+      "label": "PHOTOSHOP DEFAULT KEYMAP - WINDOWS",
+      "dataset": "assets/json/photoshop.json",
+      "docs": "https://helpx.adobe.com/photoshop/using/default-keyboard-shortcuts.html",
+      "cardLabel": "PHOTOSHOP SHORTCUTS",
+      "categories": "photoshop"
     }
   ]
 }

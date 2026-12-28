@@ -36,9 +36,9 @@ assert.equal(keys(entry(corel, 'Drawing Tools', 'Pan Tool')), 'H');
 assert.equal(keys(entry(illustrator, 'Selection & Object Management', 'Make a Clipping Mask')), 'Ctrl + 7');
 assert.equal(keys(entry(illustrator, 'Selection & Object Management', 'Release a Clipping Mask')), 'Alt + Ctrl + 7');
 
-assert.equal(apps.length, 3);
-assert.deepEqual(new Set(apps.map((app) => app.id)), new Set(['blender', 'coreldraw', 'illustrator']));
-assert.equal(new Set(apps.map((app) => app.dataset)).size, 3, 'each app must keep an independent dataset');
+assert.equal(apps.length, 4);
+assert.deepEqual(new Set(apps.map((app) => app.id)), new Set(['blender', 'coreldraw', 'illustrator', 'photoshop']));
+assert.equal(new Set(apps.map((app) => app.dataset)).size, 4, 'each app must keep an independent dataset');
 
 assert.equal(keys(entry(blender, 'Navigation', 'Top View')), 'Numpad7');
 assert.equal(keys(entry(blender, 'Navigation', 'Front View')), 'Numpad1');

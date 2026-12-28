@@ -10,20 +10,21 @@ const apps = read("assets/json/apps.json").apps;
 const datasets = Object.fromEntries(await Promise.all(apps.map(async (app) => [
   app.id, read(app.dataset)
 ])));
-assert.equal(apps.length, 3);
-assert.deepEqual(apps.map((app) => app.id), ["blender", "coreldraw", "illustrator"]);
-assert.equal(new Set(apps.map((app) => app.dataset)).size, 3);
+assert.equal(apps.length, 4);
+assert.deepEqual(apps.map((app) => app.id), ["blender", "coreldraw", "illustrator", "photoshop"]);
+assert.equal(new Set(apps.map((app) => app.dataset)).size, 4);
 
 const stats = getAppStats(apps, datasets);
 assert.deepEqual(stats.map(({ id, categories, shortcuts }) => ({ id, categories, shortcuts })), [
   { id: "blender", categories: 41, shortcuts: 443 },
   { id: "coreldraw", categories: 14, shortcuts: 157 },
-  { id: "illustrator", categories: 14, shortcuts: 261 }
+  { id: "illustrator", categories: 14, shortcuts: 261 },
+  { id: "photoshop", categories: 12, shortcuts: 171 }
 ]);
-assert.equal(stats.reduce((sum, app) => sum + app.shortcuts, 0), 861);
+assert.equal(stats.reduce((sum, app) => sum + app.shortcuts, 0), 1032);
 const clipping = searchShortcuts(apps, datasets, "clipping mask");
-assert.equal(clipping.length, 2);
-assert.ok(clipping.every((result) => result.app.id === "illustrator"));
+assert.equal(clipping.length, 3);
+assert.ok(clipping.every((result) => ["illustrator", "photoshop"].includes(result.app.id)));
 
 const thai = searchShortcuts(apps, datasets, "รูปหลายเหลี่ยม");
 assert.ok(thai.some((result) => result.item.description === "Polygon Tool"));
