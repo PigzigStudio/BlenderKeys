@@ -2703,5 +2703,15 @@
         }
       ]
     }
+  ],
+  "Help & Support": [
+    {
+      "description": "Product Help Topics",
+      "description_thai": "เปิดหัวข้อความช่วยเหลือและคู่มือการใช้งาน CorelDRAW",
+      "shortcut": [
+        { "key": "F1", "class": "shortcut-key" }
+      ],
+      "note": "CorelDRAW Graphics Suite 2020 for Windows — default shortcut."
+    }
   ]
 }

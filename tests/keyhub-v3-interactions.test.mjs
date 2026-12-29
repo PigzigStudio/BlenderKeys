@@ -11,3 +11,10 @@ test("app switching and global search are wired",()=>{assert.match(app,/appRail/
 test("copy key and copy name are distinct",()=>{assert.match(app,/Copy key/);assert.match(app,/Copy name/);assert.match(app,/navigator\.clipboard/);});
 test("theme, reduced motion and discovery are wired",()=>{assert.match(app,/themeButton/);assert.match(app,/motionButton/);assert.match(app,/pickRandom/);assert.match(css,/prefers-reduced-motion/);});
 test("responsive tablet and mobile layouts exist",()=>{assert.match(css,/@media\(max-width:1100px\)/);assert.match(css,/@media\(max-width:700px\)/);});
+test("V3 resolves the registered AutoCAD icon relative to the module URL",()=>{assert.match(app,/new URL\("\.\./);assert.doesNotMatch(app,/images\.folloze\.com/);assert.match(app,/app\.icon/);assert.match(app,/aria-label/);});
+test("V3 uses registered product colors and preserves the CAD category label",()=>{assert.match(app,/app\?\.color/);assert.match(app,/appById\(id\)\?\.surface/);assert.match(app,/app\.categoryLabel/);assert.match(app,/setProperty\("--app-surface"/);assert.match(css,/--app-surface/);assert.match(css,/\.app-rail button\[aria-pressed=true\]\{background:var\(--app\)/);assert.match(css,/\.app-rail-icon\{[^}]*object-fit:contain/);assert.match(css,/\.app-card-icon\{[^}]*object-fit:contain/);});
+test("AutoCAD mark receives larger dimensions without resizing other app icons",()=>{assert.match(app,/className==="app-rail-icon"\?\(app.id==="autocad"\?46:28\):\(app.id==="autocad"\?68:40\)/);assert.match(app,/image\.style\.width=size\+"px"/);assert.match(app,/image\.style\.height=size\+"px"/);});
+const registry=JSON.parse(readFileSync(new URL("../assets/json/apps.json",import.meta.url),"utf8"));
+const autocad=registry.apps.find(app=>app.id==="autocad");
+const autocadSvg=readFileSync(new URL("../assets/images/autocad-product-mark.svg",import.meta.url),"utf8");
+test("AutoCAD uses a valid local tight-crop SVG with a visible CAD label",()=>{assert.equal(autocad.icon,"assets/images/autocad-product-mark.svg");assert.match(autocadSvg,/<svg\b/);assert.match(autocadSvg,/viewBox="0 0 430 389"/);assert.match(autocadSvg,/>CAD<\/text>/);});

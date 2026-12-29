@@ -1220,3 +1220,45 @@ function initMobileNav() {
   window.addEventListener("resize", () => { if (window.innerWidth > 980) setOpen(false); });
 }
 initMobileNav();
+
+// === Application Brand Icons ===
+// The root page has a /BlenderKeys/ base URL, so resolve file assets from this module.
+function syncApplicationBrandIcons() {
+  const apps = allApps();
+  const iconSource = (app) => {
+    if (!app?.icon) return "";
+    if (app.icon.startsWith("data:") || app.icon.startsWith("http")) return app.icon;
+    return new URL("../" + app.icon, import.meta.url).href;
+  };
+  for (const [index, button] of [...el.labAppSwitcher.querySelectorAll(".app-btn")].entries()) {
+    const app = apps[index];
+    const dot = button.querySelector(".app-btn-left .brand-dot");
+    const src = iconSource(app);
+    if (!dot || !src) continue;
+    const icon = document.createElement("img");
+    icon.className = "app-brand-icon";
+    icon.src = src;
+    icon.alt = "";
+    icon.setAttribute("aria-hidden", "true");
+    dot.replaceWith(icon);
+  }
+  for (const [index, card] of [...el.landingAppCards.querySelectorAll(".app-card:not(.app-card-add)")].entries()) {
+    const app = apps[index];
+    const wrap = card.querySelector(".app-card-icon-wrap");
+    const tag = card.querySelector(".app-card-tag");
+    const src = iconSource(app);
+    if (tag && app?.categoryLabel && tag.textContent !== app.categoryLabel) tag.textContent = app.categoryLabel;
+    if (!wrap || !src) continue;
+    const currentIcon = wrap.querySelector("img.app-brand-icon");
+    if (currentIcon?.getAttribute("src") === src) continue;
+    const icon = document.createElement("img");
+    icon.className = "app-brand-icon";
+    icon.src = src;
+    icon.alt = app.name;
+    wrap.replaceChildren(icon);
+  }
+}
+const appIconObserver = new MutationObserver(syncApplicationBrandIcons);
+appIconObserver.observe(el.labAppSwitcher, { childList: true });
+appIconObserver.observe(el.landingAppCards, { childList: true });
+syncApplicationBrandIcons();

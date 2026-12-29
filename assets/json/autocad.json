@@ -1,0 +1,2132 @@
+{
+  "Popular Shortcuts": [
+    {
+      "description": "Save Drawing",
+      "description_thai": "บันทึกแบบร่างปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open Drawing",
+      "description_thai": "เปิดไฟล์แบบร่าง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "New Drawing",
+      "description_thai": "สร้างแบบร่างใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Plot",
+      "description_thai": "พิมพ์หรือส่งออกแบบร่าง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Undo",
+      "description_thai": "ย้อนกลับคำสั่งล่าสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Redo",
+      "description_thai": "ทำซ้ำคำสั่งที่ย้อนกลับ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Y",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select All",
+      "description_thai": "เลือกวัตถุทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Copy",
+      "description_thai": "คัดลอกวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste",
+      "description_thai": "วางวัตถุจากคลิปบอร์ด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Cut",
+      "description_thai": "ตัดวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save As",
+      "description_thai": "บันทึกแบบร่างเป็นไฟล์ใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Copy with Base Point",
+      "description_thai": "คัดลอกโดยกำหนดจุดฐาน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste as Block",
+      "description_thai": "วางเนื้อหาคลิปบอร์ดเป็นบล็อก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Cancel Command",
+      "description_thai": "ยกเลิกคำสั่งหรือการทำงานปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Esc",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Switch Open Drawings",
+      "description_thai": "สลับไปยังแบบร่างที่เปิดอยู่ถัดไป",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Tab",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Function Keys & Drafting Toggles": [
+    {
+      "description": "Help",
+      "description_thai": "เปิดวิธีใช้",
+      "shortcut": [
+        {
+          "key": "F1",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Text Window",
+      "description_thai": "แสดงหน้าต่างประวัติคำสั่ง",
+      "shortcut": [
+        {
+          "key": "F2",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Object Snap",
+      "description_thai": "เปิดหรือปิดการจับจุดอ้างอิงวัตถุ",
+      "shortcut": [
+        {
+          "key": "F3",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "3D Object Snap",
+      "description_thai": "เปิดหรือปิดการจับจุดอ้างอิงวัตถุ 3 มิติ",
+      "shortcut": [
+        {
+          "key": "F4",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Isoplane",
+      "description_thai": "สลับระนาบไอโซเมตริก",
+      "shortcut": [
+        {
+          "key": "F5",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Dynamic UCS",
+      "description_thai": "เปิดหรือปิด UCS แบบไดนามิก",
+      "shortcut": [
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Grid Display",
+      "description_thai": "เปิดหรือปิดเส้นกริด",
+      "shortcut": [
+        {
+          "key": "F7",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Ortho Mode",
+      "description_thai": "จำกัดแนวเคอร์เซอร์ให้เป็นแนวตั้งหรือแนวนอน",
+      "shortcut": [
+        {
+          "key": "F8",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Snap Mode",
+      "description_thai": "เปิดหรือปิดการเลื่อนเคอร์เซอร์ตามระยะ Snap",
+      "shortcut": [
+        {
+          "key": "F9",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Polar Tracking",
+      "description_thai": "เปิดหรือปิดการติดตามแนวมุม Polar",
+      "shortcut": [
+        {
+          "key": "F10",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Object Snap Tracking",
+      "description_thai": "เปิดหรือปิดการติดตามจุดจับวัตถุ",
+      "shortcut": [
+        {
+          "key": "F11",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Dynamic Input",
+      "description_thai": "เปิดหรือปิดการป้อนค่าข้างเคอร์เซอร์",
+      "shortcut": [
+        {
+          "key": "F12",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Interface & Palettes": [
+    {
+      "description": "Clean Screen",
+      "description_thai": "ซ่อนองค์ประกอบหน้าจอเพื่อเพิ่มพื้นที่ทำงาน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "0",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Properties Palette",
+      "description_thai": "เปิดหรือปิดพาเนลคุณสมบัติ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "1",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "DesignCenter",
+      "description_thai": "เปิด DesignCenter",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "2",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Tool Palettes",
+      "description_thai": "เปิดหรือปิดพาเลตเครื่องมือ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "3",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "QuickCalc",
+      "description_thai": "เปิดเครื่องคิดเลข QuickCalc",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "8",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Command Line",
+      "description_thai": "เปิดหรือปิดบรรทัดคำสั่ง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "9",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Command Aliases (Command Line)": [
+    {
+      "description": "LINE",
+      "description_thai": "วาดเส้นตรง",
+      "shortcut": [
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ L ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "CIRCLE",
+      "description_thai": "วาดวงกลม",
+      "shortcut": [
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ C ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "ARC",
+      "description_thai": "วาดส่วนโค้ง",
+      "shortcut": [
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ A ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "PLINE",
+      "description_thai": "วาดเส้นหลายช่วงต่อเนื่อง",
+      "shortcut": [
+        {
+          "key": "PL",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ PL ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "RECTANG",
+      "description_thai": "วาดรูปสี่เหลี่ยมผืนผ้า",
+      "shortcut": [
+        {
+          "key": "REC",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ REC ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "MOVE",
+      "description_thai": "ย้ายวัตถุ",
+      "shortcut": [
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ M ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "COPY",
+      "description_thai": "คัดลอกวัตถุ",
+      "shortcut": [
+        {
+          "key": "CO",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ CO ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "ROTATE",
+      "description_thai": "หมุนวัตถุ",
+      "shortcut": [
+        {
+          "key": "RO",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ RO ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "SCALE",
+      "description_thai": "ปรับขนาดวัตถุ",
+      "shortcut": [
+        {
+          "key": "SC",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ SC ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "MIRROR",
+      "description_thai": "สะท้อนวัตถุ",
+      "shortcut": [
+        {
+          "key": "MI",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ MI ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "OFFSET",
+      "description_thai": "สร้างเส้นหรือรูปทรงขนานตามระยะ",
+      "shortcut": [
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ O ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "TRIM",
+      "description_thai": "ตัดส่วนวัตถุที่เกินขอบเขต",
+      "shortcut": [
+        {
+          "key": "TR",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ TR ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "EXTEND",
+      "description_thai": "ต่อวัตถุให้ถึงขอบเขต",
+      "shortcut": [
+        {
+          "key": "EX",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ EX ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "ERASE",
+      "description_thai": "ลบวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ E ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "EXPLODE",
+      "description_thai": "แยกบล็อกหรือวัตถุประกอบ",
+      "shortcut": [
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ X ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "HATCH",
+      "description_thai": "เติมลวดลายในพื้นที่ปิด",
+      "shortcut": [
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ H ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "FILLET",
+      "description_thai": "สร้างมุมโค้งเชื่อมระหว่างวัตถุ",
+      "shortcut": [
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ F ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "CHAMFER",
+      "description_thai": "ตัดมุมเชื่อมระหว่างวัตถุ",
+      "shortcut": [
+        {
+          "key": "CHA",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ CHA ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "ARRAY",
+      "description_thai": "สร้างชุดสำเนาวัตถุแบบอาร์เรย์",
+      "shortcut": [
+        {
+          "key": "AR",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ AR ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "DIMSTYLE",
+      "description_thai": "จัดการรูปแบบการบอกขนาด",
+      "shortcut": [
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ D ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "LAYER",
+      "description_thai": "จัดการเลเยอร์",
+      "shortcut": [
+        {
+          "key": "LA",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ LA ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "BLOCK",
+      "description_thai": "สร้างบล็อกจากวัตถุที่เลือก",
+      "shortcut": [
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ B ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "INSERT",
+      "description_thai": "แทรกบล็อกหรือไฟล์อ้างอิง",
+      "shortcut": [
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ I ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "MATCHPROP",
+      "description_thai": "คัดลอกคุณสมบัติระหว่างวัตถุ",
+      "shortcut": [
+        {
+          "key": "MA",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ MA ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "AREA",
+      "description_thai": "คำนวณพื้นที่และเส้นรอบรูป",
+      "shortcut": [
+        {
+          "key": "AA",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ AA ใน Command Line แล้วกด Enter"
+    },
+    {
+      "description": "DIST",
+      "description_thai": "วัดระยะห่างระหว่างจุด",
+      "shortcut": [
+        {
+          "key": "DI",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Command alias — พิมพ์ DI ใน Command Line แล้วกด Enter"
+    }
+  ],
+  "Temporary Override Keys": [
+    {
+      "description": "Toggle Object Snap",
+      "description_thai": "สลับการเปิดหรือปิด Object Snap",
+      "shortcut": [
+        {
+          "key": "F3",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles OSNAP. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Dynamic UCS",
+      "description_thai": "สลับการตรวจจับ Dynamic UCS",
+      "shortcut": [
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles UCSDETECT (AutoCAD only). กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Ortho Mode",
+      "description_thai": "สลับโหมด Ortho สำหรับล็อกทิศทางแนวนอนหรือแนวตั้ง",
+      "shortcut": [
+        {
+          "key": "F8",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles ORTHOMODE. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Snap Mode",
+      "description_thai": "สลับการทำงานของ Snap Mode",
+      "shortcut": [
+        {
+          "key": "F9",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles SNAPMODE. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Polar Tracking",
+      "description_thai": "สลับการติดตามแนว Polar",
+      "shortcut": [
+        {
+          "key": "F10",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles Polar Tracking. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Object Snap Tracking",
+      "description_thai": "สลับการติดตามแนวจากจุด Object Snap",
+      "shortcut": [
+        {
+          "key": "F11",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles Object Snap Tracking. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Dynamic Input",
+      "description_thai": "สลับการป้อนค่าระยะและมุมใกล้เคอร์เซอร์",
+      "shortcut": [
+        {
+          "key": "F12",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles Dynamic Input. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Temporary Ortho Override",
+      "description_thai": "กด Shift ค้างเพื่อสลับการทำงาน Ortho ชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles ORTHOMODE. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Temporary Object Snap Override",
+      "description_thai": "กด Shift และเครื่องหมายอัญประกาศเดี่ยวเพื่อสลับ OSNAP",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "'",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles OSNAP. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Object Snap Override: Center",
+      "description_thai": "แทนที่ Object Snap ชั่วคราวเป็น Center",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": ",",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Object Snap Override: Center. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Temporary Polar Tracking Override",
+      "description_thai": "สลับ Polar Tracking ชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": ".",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles Polar Tracking. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Temporary Dynamic UCS Override",
+      "description_thai": "สลับ UCSDETECT ชั่วคราว (AutoCAD เท่านั้น)",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "/",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles UCSDETECT (AutoCAD only). กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Enable Object Snap Enforcement",
+      "description_thai": "เปิดใช้การบังคับ Object Snap ชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Enables Object Snap Enforcement. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Placement Suggestion",
+      "description_thai": "สลับคำแนะนำตำแหน่งชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles Placement Suggestion. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Object Snap Tracking",
+      "description_thai": "สลับการติดตาม Object Snap ชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles Object Snap Tracking. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Object Snap",
+      "description_thai": "สลับการเปิดหรือปิด OSNAP ชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles OSNAP. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Object Snap Override: Center",
+      "description_thai": "แทนที่ Object Snap ชั่วคราวเป็น Center",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Object Snap Override: Center. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Disable All Snapping and Tracking",
+      "description_thai": "ปิดการช่วยจัดแนวและติดตามทั้งหมดชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Disable All Snapping and Tracking. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Object Snap Override: Endpoint",
+      "description_thai": "แทนที่ Object Snap ชั่วคราวเป็น Endpoint",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Object Snap Override: Endpoint. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Disable All Snapping and Tracking",
+      "description_thai": "ปิดการช่วยจัดแนวและติดตามทั้งหมดชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Disable All Snapping and Tracking. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Object Snap Override: Midpoint",
+      "description_thai": "แทนที่ Object Snap ชั่วคราวเป็น Midpoint",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Object Snap Override: Midpoint. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Object Snap Override: Endpoint",
+      "description_thai": "แทนที่ Object Snap ชั่วคราวเป็น Endpoint",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Object Snap Override: Endpoint. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Object Snap Tracking",
+      "description_thai": "สลับการติดตาม Object Snap ชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "Q",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles Object Snap Tracking. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Enable Object Snap Enforcement",
+      "description_thai": "เปิดใช้การบังคับ Object Snap ชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Enables Object Snap Enforcement. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Object Snap Override: Midpoint",
+      "description_thai": "แทนที่ Object Snap ชั่วคราวเป็น Midpoint",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Object Snap Override: Midpoint. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Placement Suggestion",
+      "description_thai": "สลับคำแนะนำตำแหน่งชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles Placement Suggestion. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Polar Tracking",
+      "description_thai": "สลับ Polar Tracking ชั่วคราว",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles Polar Tracking. กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    },
+    {
+      "description": "Toggle Dynamic UCS",
+      "description_thai": "สลับ UCSDETECT ชั่วคราว (AutoCAD เท่านั้น)",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": ""
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Temporary override — Toggles UCSDETECT (AutoCAD only). กดค้างหรือใช้คีย์ผสมตามรายการเพื่อแทนที่การตั้งค่าชั่วคราว; ไม่ใช่ Command Alias."
+    }
+  ],
+  "Additional Keyboard Shortcuts":   [
+    {
+      "description": "Close Application Window",
+      "description_thai": "ปิดหน้าต่างโปรแกรม AutoCAD",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F4",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open Macros Dialog",
+      "description_thai": "เปิดหน้าต่าง Macros (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F8",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Open Visual Basic Editor",
+      "description_thai": "เปิด Visual Basic Editor (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F11",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Display Text Window",
+      "description_thai": "แสดงหน้าต่างข้อความและประวัติคำสั่ง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F2",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Close Current Drawing",
+      "description_thai": "ปิดแบบร่างที่กำลังเปิดอยู่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F4",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Next File Tab",
+      "description_thai": "สลับไปยังแท็บไฟล์ถัดไป",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Sheet Set Manager",
+      "description_thai": "เปิดหรือปิด Sheet Set Manager",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "4",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle dbConnect Manager",
+      "description_thai": "เปิดหรือปิด dbConnect Manager (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "6",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Toggle Markup Set Manager",
+      "description_thai": "เปิดหรือปิด Markup Set Manager",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "7",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Groups",
+      "description_thai": "เปิดหรือปิดการเลือกแบบกลุ่ม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Snap",
+      "description_thai": "เปิดหรือปิดโหมด Snap",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Dynamic UCS",
+      "description_thai": "เปิดหรือปิด Dynamic UCS (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Cycle Isometric Planes",
+      "description_thai": "สลับระนาบ Isometric",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Enable Implied Faces and Extrusion",
+      "description_thai": "เปิดใช้ implied faces และการดึงผิวที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Running Object Snaps",
+      "description_thai": "เปิดหรือปิด Running Object Snaps",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Grid Display",
+      "description_thai": "เปิดหรือปิดการแสดง Grid",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle PICKSTYLE",
+      "description_thai": "เปิดหรือปิด PICKSTYLE",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Palette Visibility",
+      "description_thai": "ซ่อนหรือแสดงพาเลตด้วย HIDEPALETTES/SHOWPALETTES",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Coordinates Display",
+      "description_thai": "เปิดหรือปิดการแสดงพิกัด (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Toggle Infer Constraints",
+      "description_thai": "เปิดหรือปิด Infer Constraints (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Repeat Last Command (Ctrl+J)",
+      "description_thai": "เรียกใช้คำสั่งล่าสุดซ้ำ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "J",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Insert Hyperlink",
+      "description_thai": "แทรกไฮเปอร์ลิงก์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Ortho Mode",
+      "description_thai": "เปิดหรือปิดโหมด Ortho",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select Previous Objects",
+      "description_thai": "เลือกวัตถุชุดที่เลือกไว้ก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Repeat Last Command (Ctrl+M)",
+      "description_thai": "เรียกใช้คำสั่งล่าสุดซ้ำ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Quick Properties",
+      "description_thai": "เปิดหรือปิด Quick Properties",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "P",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Quit Application",
+      "description_thai": "ออกจากโปรแกรม AutoCAD",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Q",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Cycle Viewports",
+      "description_thai": "สลับไปยัง Viewport ถัดไปใน Model หรือ Layout ปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Tablet Mode",
+      "description_thai": "เปิดหรือปิดโหมด Tablet",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Polar Tracking",
+      "description_thai": "เปิดหรือปิด Polar Tracking",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Selection Cycling",
+      "description_thai": "เปิดหรือปิด Selection Cycling",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle 3D Object Snap",
+      "description_thai": "เปิดหรือปิด 3D Object Snap (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Y",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Cancel Current Command (Ctrl+[)",
+      "description_thai": "ยกเลิกคำสั่งที่กำลังทำงาน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Cancel Current Command (Ctrl+\\)",
+      "description_thai": "ยกเลิกคำสั่งที่กำลังทำงาน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "\\",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Focus Start Tab",
+      "description_thai": "ย้ายโฟกัสไปยังแท็บ Start",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Home",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Previous Layout",
+      "description_thai": "ไปยัง Layout ก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Page Up",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Next Layout",
+      "description_thai": "ไปยัง Layout ถัดไป",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Page Down",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Previous File Tab",
+      "description_thai": "สลับไปยังแท็บไฟล์ก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Tab",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Subobject Selection: No Filter",
+      "description_thai": "เลือก Subobject โดยไม่กรองชนิด (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F1",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Subobject Selection: Vertices",
+      "description_thai": "จำกัดการเลือก Subobject เฉพาะ Vertex (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F2",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Subobject Selection: Edges",
+      "description_thai": "จำกัดการเลือก Subobject เฉพาะ Edge (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F3",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Subobject Selection: Faces",
+      "description_thai": "จำกัดการเลือก Subobject เฉพาะ Face (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F4",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    },
+    {
+      "description": "Subobject Selection: Solid History",
+      "description_thai": "จำกัดการเลือก Subobject เฉพาะ Solid History (เฉพาะ AutoCAD)",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F5",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "AutoCAD only."
+    }
+  ]
+}

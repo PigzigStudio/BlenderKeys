@@ -10,18 +10,23 @@ const apps = read("assets/json/apps.json").apps;
 const datasets = Object.fromEntries(await Promise.all(apps.map(async (app) => [
   app.id, read(app.dataset)
 ])));
-assert.equal(apps.length, 4);
-assert.deepEqual(apps.map((app) => app.id), ["blender", "coreldraw", "illustrator", "photoshop"]);
-assert.equal(new Set(apps.map((app) => app.dataset)).size, 4);
+assert.equal(apps.length, 8);
+assert.deepEqual(apps.map((app) => app.id), ["blender", "coreldraw", "illustrator", "photoshop", "aftereffects", "premierepro", "autocad", "sketchup"]);
+assert.equal(new Set(apps.map((app) => app.dataset)).size, 8);
 
 const stats = getAppStats(apps, datasets);
 assert.deepEqual(stats.map(({ id, categories, shortcuts }) => ({ id, categories, shortcuts })), [
   { id: "blender", categories: 41, shortcuts: 443 },
-  { id: "coreldraw", categories: 14, shortcuts: 157 },
+  { id: "coreldraw", categories: 15, shortcuts: 158 },
   { id: "illustrator", categories: 14, shortcuts: 261 },
-  { id: "photoshop", categories: 12, shortcuts: 171 }
+  { id: "photoshop", categories: 13, shortcuts: 175 },
+  { id: "aftereffects", categories: 9, shortcuts: 91 },
+  { id: "premierepro", categories: 12, shortcuts: 193 },
+  { id: "autocad", categories: 6, shortcuts: 130 },
+  { id: "sketchup", categories: 11, shortcuts: 49 }
 ]);
-assert.equal(stats.reduce((sum, app) => sum + app.shortcuts, 0), 1032);
+assert.equal(stats.reduce((sum, app) => sum + app.shortcuts, 0), 1500);
+assert.ok(searchShortcuts(apps, datasets, "push pull", "sketchup").some((result) => result.item.description === "Push/Pull"));
 const clipping = searchShortcuts(apps, datasets, "clipping mask");
 assert.equal(clipping.length, 3);
 assert.ok(clipping.every((result) => ["illustrator", "photoshop"].includes(result.app.id)));

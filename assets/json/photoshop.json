@@ -2345,20 +2345,22 @@
       ]
     },
     {
-      "description": "Next / Previous Brush",
-      "description_thai": "เปลี่ยนหัวแปรงถัดไป/ก่อนหน้า",
+      "description": "Previous Brush",
+      "description_thai": "เปลี่ยนไปยังหัวแปรงก่อนหน้า",
+      "shortcut": [
+        {
+          "key": ",",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Next Brush",
+      "description_thai": "เปลี่ยนไปยังหัวแปรงถัดไป",
       "shortcut": [
         {
           "key": ".",
           "class": "shortcut-key"
-        },
-        {
-          "key": "/",
-          "class": "key-combine"
-        },
-        {
-          "key": ",",
-          "class": "key-combine"
         }
       ]
     }
@@ -3445,14 +3447,6 @@
       "description_thai": "เปิด/ปิดแผง Actions",
       "shortcut": [
         {
-          "key": "Alt",
-          "class": "shortcut-key"
-        },
-        {
-          "key": "+",
-          "class": "key-combine"
-        },
-        {
           "key": "F9",
           "class": "shortcut-key"
         }
@@ -3467,6 +3461,73 @@
           "class": "shortcut-key"
         }
       ]
+    }
+  ],
+  "Channel Selection (Mouse + Keyboard)":   [
+    {
+      "description": "Add Channel to Selection (Ctrl+Shift+Click)",
+      "description_thai": "เพิ่ม Alpha Channel ที่คลิกเข้าไปใน Selection ปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Mouse + keyboard action: hold Ctrl+Shift and click the alpha-channel thumbnail."
+    },
+    {
+      "description": "Subtract Channel from Selection (Ctrl+Alt+Click)",
+      "description_thai": "นำพื้นที่ของ Alpha Channel ที่คลิกออกจาก Selection ปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Mouse + keyboard action: hold Ctrl+Alt and click the alpha-channel thumbnail."
+    },
+    {
+      "description": "Intersect Channel with Selection (Ctrl+Alt+Shift+Click)",
+      "description_thai": "เลือกเฉพาะพื้นที่ซ้อนทับระหว่าง Selection ปัจจุบันกับ Alpha Channel ที่คลิก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Mouse + keyboard action: hold Ctrl+Alt+Shift and click the alpha-channel thumbnail."
     }
   ]
 }

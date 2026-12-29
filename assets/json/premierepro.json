@@ -1,0 +1,3678 @@
+{
+  "Popular Shortcuts": [
+    {
+      "description": "Undo",
+      "description_thai": "ย้อนกลับการแก้ไขล่าสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Redo",
+      "description_thai": "ทำซ้ำการแก้ไขที่ย้อนกลับ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save Project",
+      "description_thai": "บันทึกโปรเจกต์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "New Sequence",
+      "description_thai": "สร้างซีเควนซ์ใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open Project",
+      "description_thai": "เปิดโปรเจกต์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Import Media",
+      "description_thai": "นำเข้าสื่อเข้ามาในโปรเจกต์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Export Media",
+      "description_thai": "เปิดหน้าต่างส่งออกสื่อ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Add Edit",
+      "description_thai": "ตัดคลิป ณ ตำแหน่งหัวอ่าน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Add Marker",
+      "description_thai": "เพิ่มมาร์กเกอร์ ณ ตำแหน่งหัวอ่าน",
+      "shortcut": [
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Mark In",
+      "description_thai": "กำหนดจุดเริ่มต้นช่วง In",
+      "shortcut": [
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Mark Out",
+      "description_thai": "กำหนดจุดสิ้นสุดช่วง Out",
+      "shortcut": [
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Snap in Timeline",
+      "description_thai": "เปิดหรือปิดการดูดติดของคลิปในไทม์ไลน์",
+      "shortcut": [
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Project & File Management": [
+    {
+      "description": "New Project",
+      "description_thai": "สร้างโปรเจกต์ใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "New Sequence",
+      "description_thai": "สร้างซีเควนซ์ใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "N",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open Project",
+      "description_thai": "เปิดโปรเจกต์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Close",
+      "description_thai": "ปิดหน้าต่างปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Close Project",
+      "description_thai": "ปิดโปรเจกต์ปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "W",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save Project",
+      "description_thai": "บันทึกโปรเจกต์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save As",
+      "description_thai": "บันทึกโปรเจกต์เป็นไฟล์ใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Save a Copy",
+      "description_thai": "บันทึกสำเนาโปรเจกต์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Import from Media Browser",
+      "description_thai": "นำเข้าสื่อผ่าน Media Browser",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Import Media",
+      "description_thai": "นำเข้าไฟล์สื่อ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Export Media",
+      "description_thai": "เปิดหน้าต่างส่งออกสื่อ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Send to Media Encoder",
+      "description_thai": "ส่งงานไปยัง Adobe Media Encoder",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Get Media File Properties",
+      "description_thai": "ดูคุณสมบัติไฟล์สื่อที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Exit Premiere",
+      "description_thai": "ออกจากโปรแกรม Premiere",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Q",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Editing & Clip Operations": [
+    {
+      "description": "Undo",
+      "description_thai": "ย้อนกลับการแก้ไขล่าสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Redo",
+      "description_thai": "ทำซ้ำการแก้ไขที่ย้อนกลับ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Z",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Cut",
+      "description_thai": "ตัดรายการที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Copy",
+      "description_thai": "คัดลอกรายการที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste",
+      "description_thai": "วางรายการที่คัดลอกหรือตัด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Paste Attributes",
+      "description_thai": "วางคุณสมบัติจากคลิปที่คัดลอก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "V",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Clear",
+      "description_thai": "ลบรายการที่เลือก",
+      "shortcut": [
+        {
+          "key": "Delete",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Ripple Delete",
+      "description_thai": "ลบรายการพร้อมปิดช่องว่าง",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Delete",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Duplicate",
+      "description_thai": "ทำสำเนารายการที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "/",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select All",
+      "description_thai": "เลือกรายการทั้งหมดในบริบทปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Deselect All",
+      "description_thai": "ยกเลิกการเลือกทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Find",
+      "description_thai": "ค้นหารายการ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Edit Original",
+      "description_thai": "เปิดไฟล์ต้นฉบับในแอปที่เชื่อมโยง",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Keyboard Shortcuts",
+      "description_thai": "เปิดหน้าต่างตั้งค่าคีย์ลัด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Make Subclip",
+      "description_thai": "สร้าง Subclip จากคลิปที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Audio Channels",
+      "description_thai": "เปิดการตั้งค่า Audio Channels ของคลิป",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Audio Gain",
+      "description_thai": "เปิดการตั้งค่า Audio Gain ของคลิป",
+      "shortcut": [
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Speed Duration",
+      "description_thai": "เปิดการตั้งค่าความเร็วและระยะเวลาคลิป",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Insert",
+      "description_thai": "แทรกคลิปที่ Source Monitor ณ ตำแหน่งหัวอ่าน",
+      "shortcut": [
+        {
+          "key": ",",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Overwrite",
+      "description_thai": "เขียนทับคลิปในไทม์ไลน์ ณ ตำแหน่งหัวอ่าน",
+      "shortcut": [
+        {
+          "key": ".",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Enable Clip",
+      "description_thai": "เปิดหรือปิดการใช้งานคลิปที่เลือก",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Link Clips",
+      "description_thai": "เชื่อมคลิปที่เลือกเข้าด้วยกัน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Group Clips",
+      "description_thai": "จัดกลุ่มคลิปที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Ungroup Clips",
+      "description_thai": "ยกเลิกการจัดกลุ่มคลิป",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "G",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Sequence & Timeline": [
+    {
+      "description": "Render Effects In to Out",
+      "description_thai": "เรนเดอร์เอฟเฟกต์ในช่วง In ถึง Out",
+      "shortcut": [
+        {
+          "key": "Enter",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Match Frame",
+      "description_thai": "ค้นหาเฟรมต้นฉบับที่ตรงกับเฟรมปัจจุบัน",
+      "shortcut": [
+        {
+          "key": "F",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Reverse Match Frame",
+      "description_thai": "ค้นหาเฟรมในซีเควนซ์ที่ตรงกับต้นฉบับ",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Add Edit",
+      "description_thai": "ตัดคลิป ณ ตำแหน่งหัวอ่าน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Add Edit to All Tracks",
+      "description_thai": "ตัดทุกแทร็กที่ตำแหน่งหัวอ่าน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "K",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Trim Edit",
+      "description_thai": "เข้าสู่การปรับจุดตัดแบบ Trim Edit",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Extend Selected Edit to Playhead",
+      "description_thai": "ขยายจุดตัดที่เลือกไปยังหัวอ่าน",
+      "shortcut": [
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Apply Video Transition",
+      "description_thai": "ใช้ทรานซิชันวิดีโอเริ่มต้น",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Apply Audio Transition",
+      "description_thai": "ใช้ทรานซิชันเสียงเริ่มต้น",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Apply Default Transitions to Selection",
+      "description_thai": "ใช้ทรานซิชันเริ่มต้นกับรายการที่เลือก",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "D",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lift",
+      "description_thai": "ยกคลิปออกโดยคงช่องว่างไว้",
+      "shortcut": [
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Extract",
+      "description_thai": "นำช่วงที่เลือกออกและปิดช่องว่าง",
+      "shortcut": [
+        {
+          "key": "'",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Zoom In Timeline",
+      "description_thai": "ซูมเข้าไทม์ไลน์",
+      "shortcut": [
+        {
+          "key": "=",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Zoom Out Timeline",
+      "description_thai": "ซูมออกไทม์ไลน์",
+      "shortcut": [
+        {
+          "key": "-",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Next in Sequence",
+      "description_thai": "ไปยังจุดตัดถัดไปในซีเควนซ์",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Previous in Sequence",
+      "description_thai": "ไปยังจุดตัดก่อนหน้าในซีเควนซ์",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Snap in Timeline",
+      "description_thai": "เปิดหรือปิดการดูดติดของคลิปในไทม์ไลน์",
+      "shortcut": [
+        {
+          "key": "S",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Make Subsequence",
+      "description_thai": "สร้างซีเควนซ์ย่อยจากช่วงที่เลือก",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "U",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Add New Caption Track",
+      "description_thai": "เพิ่มแทร็กคำบรรยายใหม่",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "A",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Add Caption at Playhead",
+      "description_thai": "เพิ่มคำบรรยาย ณ ตำแหน่งหัวอ่าน",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "C",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Next Caption Segment",
+      "description_thai": "ไปยังช่วงคำบรรยายถัดไป",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Down",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Previous Caption Segment",
+      "description_thai": "ไปยังช่วงคำบรรยายก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Up",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Markers & Navigation": [
+    {
+      "description": "Mark In",
+      "description_thai": "กำหนดจุดเริ่มต้นช่วง In",
+      "shortcut": [
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Mark Out",
+      "description_thai": "กำหนดจุดสิ้นสุดช่วง Out",
+      "shortcut": [
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Mark Clip",
+      "description_thai": "กำหนด In/Out ตามขอบเขตคลิปที่เลือก",
+      "shortcut": [
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Mark Selection",
+      "description_thai": "กำหนด In/Out ตามช่วงที่เลือก",
+      "shortcut": [
+        {
+          "key": "/",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Go to In",
+      "description_thai": "ย้ายหัวอ่านไปยังจุด In",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Go to Out",
+      "description_thai": "ย้ายหัวอ่านไปยังจุด Out",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Clear In",
+      "description_thai": "ล้างจุด In",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Clear Out",
+      "description_thai": "ล้างจุด Out",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Clear In and Out",
+      "description_thai": "ล้างจุด In และ Out",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "X",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Add Marker",
+      "description_thai": "เพิ่มมาร์กเกอร์ ณ ตำแหน่งหัวอ่าน",
+      "shortcut": [
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Go to Next Marker",
+      "description_thai": "ไปยังมาร์กเกอร์ถัดไป",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Go to Previous Marker",
+      "description_thai": "ไปยังมาร์กเกอร์ก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Clear Selected Marker",
+      "description_thai": "ลบมาร์กเกอร์ที่เลือก",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Clear All Markers",
+      "description_thai": "ลบมาร์กเกอร์ทั้งหมด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "M",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Graphics & Titles": [
+    {
+      "description": "Text",
+      "description_thai": "สร้างเลเยอร์ข้อความ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Rectangle",
+      "description_thai": "สร้างเลเยอร์สี่เหลี่ยม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Ellipse",
+      "description_thai": "สร้างเลเยอร์วงรี",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "E",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Bring to Front",
+      "description_thai": "นำวัตถุที่เลือกมาไว้ด้านหน้าสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Bring Forward",
+      "description_thai": "เลื่อนวัตถุที่เลือกขึ้นหนึ่งลำดับ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Send Backward",
+      "description_thai": "เลื่อนวัตถุที่เลือกลงหนึ่งลำดับ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Send to Back",
+      "description_thai": "ส่งวัตถุที่เลือกไปไว้ด้านหลังสุด",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select Next Layer",
+      "description_thai": "เลือกเลเยอร์ถัดไป",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select Previous Layer",
+      "description_thai": "เลือกเลเยอร์ก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Workspace & Panels": [
+    {
+      "description": "All Panels Workspace",
+      "description_thai": "สลับไปยัง Workspace All Panels",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "1",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Assembly Workspace",
+      "description_thai": "สลับไปยัง Workspace Assembly",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "2",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Audio Workspace",
+      "description_thai": "สลับไปยัง Workspace Audio",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "3",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Captions and Graphics Workspace",
+      "description_thai": "สลับไปยัง Workspace Captions and Graphics",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "4",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Color Workspace",
+      "description_thai": "สลับไปยัง Workspace Color",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "5",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Editing Workspace",
+      "description_thai": "สลับไปยัง Workspace Editing",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Effects Workspace",
+      "description_thai": "สลับไปยัง Workspace Effects",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "7",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Essential Workspace",
+      "description_thai": "สลับไปยัง Workspace Essential",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "8",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Learning Workspace",
+      "description_thai": "สลับไปยัง Workspace Learning",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "9",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Reset to Saved Layout",
+      "description_thai": "คืนค่า Workspace เป็นเลย์เอาต์ที่บันทึกไว้",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "0",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Audio Clip Mixer Panel",
+      "description_thai": "เปิดแผง Audio Clip Mixer",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "9",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Audio Track Mixer Panel",
+      "description_thai": "เปิดแผง Audio Track Mixer",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "6",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Effect Controls Panel",
+      "description_thai": "เปิดแผง Effect Controls",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "5",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Effects Panel",
+      "description_thai": "เปิดแผง Effects",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "7",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Media Browser Panel",
+      "description_thai": "เปิดแผง Media Browser",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "8",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Program Monitor Panel",
+      "description_thai": "เปิดแผง Program Monitor",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "4",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Projects Panel",
+      "description_thai": "เปิดแผง Projects",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "1",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Source Monitor Panel",
+      "description_thai": "เปิดแผง Source Monitor",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "2",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Timeline Panel",
+      "description_thai": "เปิดแผง Timeline",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "3",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Program Monitor & Viewer": [
+    {
+      "description": "Show Rulers",
+      "description_thai": "แสดงหรือซ่อนไม้บรรทัดใน Program Monitor",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show Guides",
+      "description_thai": "แสดงหรือซ่อนเส้นไกด์ใน Program Monitor",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Snap in Program Monitor",
+      "description_thai": "เปิดหรือปิดการดูดติดกับไกด์ใน Program Monitor",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ";",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Lock Guides",
+      "description_thai": "ล็อกเส้นไกด์ใน Program Monitor",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "R",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Selected Object Up Five Frames",
+      "description_thai": "ขยับกราฟิกที่เลือกขึ้นห้าเฟรม",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Up",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Selected Object Right Five Frames",
+      "description_thai": "ขยับกราฟิกที่เลือกไปทางขวาห้าเฟรม",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Right",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Selected Object Left Five Frames",
+      "description_thai": "ขยับกราฟิกที่เลือกไปทางซ้ายห้าเฟรม",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Left",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Selected Object Down Five Frames",
+      "description_thai": "ขยับกราฟิกที่เลือกลงห้าเฟรม",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Down",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Selected Object Up One Frame",
+      "description_thai": "ขยับกราฟิกที่เลือกขึ้นหนึ่งเฟรม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Up",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Selected Object Right One Frame",
+      "description_thai": "ขยับกราฟิกที่เลือกไปทางขวาหนึ่งเฟรม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Right",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Selected Object Left One Frame",
+      "description_thai": "ขยับกราฟิกที่เลือกไปทางซ้ายหนึ่งเฟรม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Left",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Selected Object Down One Frame",
+      "description_thai": "ขยับกราฟิกที่เลือกลงหนึ่งเฟรม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Down",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Project Panel": [
+    {
+      "description": "New Bin",
+      "description_thai": "สร้าง Bin ใหม่ใน Project panel",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "B",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Delete Project Item",
+      "description_thai": "ลบรายการที่เลือกใน Project panel",
+      "shortcut": [
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Project List View",
+      "description_thai": "เปลี่ยน Project panel เป็น List View",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Page Up",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Project Icon View",
+      "description_thai": "เปลี่ยน Project panel เป็น Icon View",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Page Down",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Hover Scrub",
+      "description_thai": "เปิดหรือปิด Hover Scrub ใน Project panel",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "H",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Delete Selection with Options",
+      "description_thai": "ลบรายการที่เลือกพร้อมตัวเลือกเพิ่มเติม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Delete",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Extend Selection Down",
+      "description_thai": "ขยายการเลือกลงด้านล่าง",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Down",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Extend Selection Left",
+      "description_thai": "ขยายการเลือกไปทางซ้าย",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Left",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Extend Selection Right",
+      "description_thai": "ขยายการเลือกไปทางขวา",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Right",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Extend Selection Up",
+      "description_thai": "ขยายการเลือกขึ้นด้านบน",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Up",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Move Selection Down",
+      "description_thai": "เลื่อนการเลือกลงหนึ่งรายการ",
+      "shortcut": [
+        {
+          "key": "Down",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Move Selection End",
+      "description_thai": "ย้ายการเลือกไปยังรายการสุดท้าย",
+      "shortcut": [
+        {
+          "key": "End",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Move Selection Home",
+      "description_thai": "ย้ายการเลือกไปยังรายการแรก",
+      "shortcut": [
+        {
+          "key": "Home",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Move Selection Left",
+      "description_thai": "เลื่อนการเลือกไปทางซ้าย",
+      "shortcut": [
+        {
+          "key": "Left",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Move Selection Page Down",
+      "description_thai": "เลื่อนการเลือกลงหนึ่งหน้า",
+      "shortcut": [
+        {
+          "key": "Page Down",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Move Selection Page Up",
+      "description_thai": "เลื่อนการเลือกขึ้นหนึ่งหน้า",
+      "shortcut": [
+        {
+          "key": "Page Up",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Move Selection Right",
+      "description_thai": "เลื่อนการเลือกไปทางขวา",
+      "shortcut": [
+        {
+          "key": "Right",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Move Selection Up",
+      "description_thai": "เลื่อนการเลือกขึ้นหนึ่งรายการ",
+      "shortcut": [
+        {
+          "key": "Up",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Next Column Field",
+      "description_thai": "ไปยังฟิลด์คอลัมน์ถัดไป",
+      "shortcut": [
+        {
+          "key": "Tab",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Next Row Field",
+      "description_thai": "ไปยังแถวถัดไป",
+      "shortcut": [
+        {
+          "key": "Enter",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open in Source Monitor",
+      "description_thai": "เปิดรายการที่เลือกใน Source Monitor",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Previous Column Field",
+      "description_thai": "ไปยังฟิลด์คอลัมน์ก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Tab",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Previous Row Field",
+      "description_thai": "ไปยังแถวก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Enter",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Thumbnail Size Next",
+      "description_thai": "เพิ่มขนาด Thumbnail",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Thumbnail Size Previous",
+      "description_thai": "ลดขนาด Thumbnail",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Toggle Project View",
+      "description_thai": "สลับรูปแบบมุมมอง Project panel",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "\\",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Project Panel Zoom In",
+      "description_thai": "ซูมเข้าใน Project panel",
+      "shortcut": [
+        {
+          "key": "=",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Project Panel Zoom Out",
+      "description_thai": "ซูมออกใน Project panel",
+      "shortcut": [
+        {
+          "key": "-",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Timeline Panel": [
+    {
+      "description": "Clear Timeline Selection",
+      "description_thai": "ยกเลิกการเลือกคลิปใน Timeline panel",
+      "shortcut": [
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Decrease Audio Tracks Height",
+      "description_thai": "ลดความสูงของแทร็กเสียง",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "-",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Decrease Video Tracks Height",
+      "description_thai": "ลดความสูงของแทร็กวิดีโอ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "-",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Increase Audio Tracks Height",
+      "description_thai": "เพิ่มความสูงของแทร็กเสียง",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "=",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Increase Video Tracks Height",
+      "description_thai": "เพิ่มความสูงของแทร็กวิดีโอ",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "=",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Clip Selection Left Five Frames",
+      "description_thai": "ขยับคลิปที่เลือกไปทางซ้ายห้าเฟรม",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Left",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Clip Selection Left One Frame",
+      "description_thai": "ขยับคลิปที่เลือกไปทางซ้ายหนึ่งเฟรม",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Left",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Clip Selection Right Five Frames",
+      "description_thai": "ขยับคลิปที่เลือกไปทางขวาห้าเฟรม",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Right",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Nudge Clip Selection Right One Frame",
+      "description_thai": "ขยับคลิปที่เลือกไปทางขวาหนึ่งเฟรม",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Right",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Ripple Delete Timeline",
+      "description_thai": "ลบคลิปพร้อมปิดช่องว่างใน Timeline panel",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Set Work Area Bar In Point",
+      "description_thai": "กำหนดจุดเริ่ม Work Area Bar",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "[",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Set Work Area Bar Out Point",
+      "description_thai": "กำหนดจุดจบ Work Area Bar",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "]",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show Next Screen",
+      "description_thai": "เลื่อนไทม์ไลน์ไปยังหน้าถัดไป",
+      "shortcut": [
+        {
+          "key": "Page Down",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Show Previous Screen",
+      "description_thai": "เลื่อนไทม์ไลน์ไปยังหน้าก่อนหน้า",
+      "shortcut": [
+        {
+          "key": "Page Up",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Slide Clip Selection Left Five Frames",
+      "description_thai": "เลื่อนคลิปโดยไม่เปลี่ยนความยาวไปทางซ้ายห้าเฟรม",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ",",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Slide Clip Selection Left One Frame",
+      "description_thai": "เลื่อนคลิปโดยไม่เปลี่ยนความยาวไปทางซ้ายหนึ่งเฟรม",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ",",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Slide Clip Selection Right Five Frames",
+      "description_thai": "เลื่อนคลิปโดยไม่เปลี่ยนความยาวไปทางขวาห้าเฟรม",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ".",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Slide Clip Selection Right One Frame",
+      "description_thai": "เลื่อนคลิปโดยไม่เปลี่ยนความยาวไปทางขวาหนึ่งเฟรม",
+      "shortcut": [
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ".",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Slip Clip Selection Left Five Frames",
+      "description_thai": "เลื่อนเนื้อหาภายในคลิปไปทางซ้ายห้าเฟรม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Left",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Slip Clip Selection Left One Frame",
+      "description_thai": "เลื่อนเนื้อหาภายในคลิปไปทางซ้ายหนึ่งเฟรม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Left",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Slip Clip Selection Right Five Frames",
+      "description_thai": "เลื่อนเนื้อหาภายในคลิปไปทางขวาห้าเฟรม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Right",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Slip Clip Selection Right One Frame",
+      "description_thai": "เลื่อนเนื้อหาภายในคลิปไปทางขวาหนึ่งเฟรม",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Right",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Audio & Effects Panels": [
+    {
+      "description": "Show Hide Audio Tracks",
+      "description_thai": "แสดงหรือซ่อนแทร็กใน Audio Track Mixer",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Alt",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "T",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Loop Audio Track Mixer",
+      "description_thai": "เปิดหรือปิด Loop ใน Audio Track Mixer",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Meter Inputs Only",
+      "description_thai": "แสดงเฉพาะมิเตอร์สัญญาณขาเข้า",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "I",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Remove Selected Effect",
+      "description_thai": "ลบเอฟเฟกต์ที่เลือกใน Effect Controls",
+      "shortcut": [
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Loop Audio-Only Playback",
+      "description_thai": "เปิดหรือปิด Loop ระหว่างเล่นเสียงอย่างเดียว",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "New Custom Bin in Effects",
+      "description_thai": "สร้าง Custom Bin ใหม่ใน Effects panel",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "/",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Delete Custom Item in Effects",
+      "description_thai": "ลบรายการที่กำหนดเองใน Effects panel",
+      "shortcut": [
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "History Step Backward",
+      "description_thai": "ย้อนกลับหนึ่งขั้นใน History panel",
+      "shortcut": [
+        {
+          "key": "Left",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "History Step Forward",
+      "description_thai": "ไปข้างหน้าหนึ่งขั้นใน History panel",
+      "shortcut": [
+        {
+          "key": "Right",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "History Delete",
+      "description_thai": "ลบรายการใน History panel",
+      "shortcut": [
+        {
+          "key": "Backspace",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Open Media Browser Item",
+      "description_thai": "เปิดรายการใน Source Monitor จาก Media Browser",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "O",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select Directory List",
+      "description_thai": "เลือก Directory List ใน Media Browser",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Left",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Select Media List",
+      "description_thai": "เลือก Media List ใน Media Browser",
+      "shortcut": [
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Right",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Metadata Loop",
+      "description_thai": "เปิดหรือปิด Loop ใน Metadata panel",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "L",
+          "class": "shortcut-key"
+        }
+      ]
+    },
+    {
+      "description": "Metadata Play",
+      "description_thai": "เล่นตัวอย่างใน Metadata panel",
+      "shortcut": [
+        {
+          "key": "Space",
+          "class": "shortcut-key"
+        }
+      ]
+    }
+  ],
+  "Panel Navigation (Contextual)":   [
+    {
+      "description": "Cycle Panels Clockwise",
+      "description_thai": "สลับไปยังแผงถัดไปตามทิศทางตามเข็มนาฬิกา",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ".",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Panel navigation; cycles the active panels clockwise."
+    },
+    {
+      "description": "Cycle Panels Counterclockwise",
+      "description_thai": "สลับไปยังแผงก่อนหน้าทวนเข็มนาฬิกา",
+      "shortcut": [
+        {
+          "key": "Ctrl",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": "Shift",
+          "class": "shortcut-key"
+        },
+        {
+          "key": "+",
+          "class": "key-combine"
+        },
+        {
+          "key": ",",
+          "class": "shortcut-key"
+        }
+      ],
+      "note": "Panel navigation; cycles the active panels counterclockwise."
+    }
+  ]
+}

@@ -54,7 +54,7 @@ export function extractRichTokens(item = {}) {
     const imgMatch = raw.match(/<img\b[^>]*\bsrc=["']([^"']+)["'][^>]*>/i);
     if (imgMatch) {
       const altMatch = raw.match(/\balt=["']([^"']*)["']/i);
-      const src = imgMatch[1].startsWith("assets/") ? "../" + imgMatch[1] : imgMatch[1];
+      const src = imgMatch[1].startsWith("assets/") ? new URL("../" + imgMatch[1], import.meta.url).href : imgMatch[1];
       out.push({ type: "icon", src, alt: (altMatch?.[1] || "Mouse").trim() });
       continue;
     }

@@ -7,7 +7,9 @@
       "dataset": "assets/json/shortcuts.json",
       "docs": "https://docs.blender.org/manual/en/latest/",
       "cardLabel": "BLENDER SHORTCUTS",
-      "categories": "blender"
+      "categories": "blender",
+      "categoryLabel": "3D",
+      "icon": "assets/images/icon-blender.svg"
     },
     {
       "id": "coreldraw",
@@ -16,7 +18,9 @@
       "dataset": "assets/json/coreldraw.json",
       "docs": "https://product.corel.com/help/CorelDRAW/540111137/Main/EN/Quick-Reference-Card/CorelDRAW-Graphics-Suite-2020-shortcuts.pdf",
       "cardLabel": "CORELDRAW SHORTCUTS",
-      "categories": "coreldraw"
+      "categories": "coreldraw",
+      "categoryLabel": "VECTOR",
+      "icon": "assets/images/icon-coreldraw.svg"
     },
     {
       "id": "illustrator",
@@ -25,7 +29,9 @@
       "dataset": "assets/json/illustrator.json",
       "docs": "https://helpx.adobe.com/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html",
       "cardLabel": "ILLUSTRATOR SHORTCUTS",
-      "categories": "illustrator"
+      "categories": "illustrator",
+      "categoryLabel": "VECTOR",
+      "icon": "https://main--federal--adobecom.aem.page/federal/assets/svgs/illustrator-64.svg"
     },
     {
       "id": "photoshop",
@@ -34,7 +40,59 @@
       "dataset": "assets/json/photoshop.json",
       "docs": "https://helpx.adobe.com/photoshop/using/default-keyboard-shortcuts.html",
       "cardLabel": "PHOTOSHOP SHORTCUTS",
-      "categories": "photoshop"
+      "categories": "photoshop",
+      "categoryLabel": "RASTER",
+      "icon": "https://main--federal--adobecom.aem.page/federal/assets/svgs/photoshop-64.svg"
+    },
+    {
+      "id": "aftereffects",
+      "name": "Adobe After Effects",
+      "label": "AFTER EFFECTS DEFAULT KEYMAP - WINDOWS",
+      "dataset": "assets/json/aftereffects.json",
+      "docs": "https://helpx.adobe.com/after-effects/desktop/get-started/keyboard-shortcuts/keyboard-shortcuts-reference.html",
+      "cardLabel": "AFTER EFFECTS SHORTCUTS",
+      "categories": "aftereffects",
+      "categoryLabel": "MOTION GRAPHICS / VFX",
+      "color": "#9999ff",
+      "surface": "#17142b",
+      "icon": "https://main--federal--adobecom.aem.page/federal/assets/svgs/after-effects-64.svg"
+    },
+    {
+      "id": "premierepro",
+      "name": "Adobe Premiere Pro",
+      "label": "PREMIERE PRO DEFAULT KEYMAP - WINDOWS",
+      "dataset": "assets/json/premierepro.json",
+      "docs": "https://helpx.adobe.com/premiere/desktop/get-started/keyboard-shortcuts/default-keyboard-shortcuts.html",
+      "cardLabel": "PREMIERE PRO SHORTCUTS",
+      "categories": "premierepro",
+      "categoryLabel": "VIDEO EDITING",
+      "icon": "https://main--federal--adobecom.aem.page/federal/assets/svgs/premiere-pro-64.svg"
+    },
+    {
+      "id": "autocad",
+      "name": "AutoCAD",
+      "label": "AUTOCAD 2026 DEFAULT KEYMAP - WINDOWS",
+      "dataset": "assets/json/autocad.json",
+      "docs": "https://help.autodesk.com/view/ACD/2026/ENU/",
+      "cardLabel": "AUTOCAD SHORTCUTS & ALIASES",
+      "categories": "autocad",
+      "categoryLabel": "CAD / DRAFTING",
+      "color": "#e51050",
+      "surface": "#1b1117",
+      "icon": "assets/images/autocad-product-mark.svg"
+    },
+    {
+      "id": "sketchup",
+      "name": "SketchUp",
+      "label": "SKETCHUP 2026 DEFAULT KEYMAP - WINDOWS",
+      "dataset": "assets/json/sketchup.json",
+      "docs": "https://help.sketchup.com/en/default-keyboard-shortcuts",
+      "cardLabel": "SKETCHUP SHORTCUTS",
+      "categories": "sketchup",
+      "categoryLabel": "3D MODELING",
+      "color": "#0d6aa8",
+      "surface": "#111b24",
+      "icon": "https://cdn.simpleicons.org/sketchup/0D6AA8"
     }
   ]
 }

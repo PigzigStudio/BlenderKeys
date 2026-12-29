@@ -1,0 +1,33 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '..');
+const apps = JSON.parse(fs.readFileSync(path.join(root, 'assets/json/apps.json'), 'utf8')).apps;
+const app = apps.find((item) => item.id === 'premierepro');
+assert.ok(app, 'Premiere Pro must be registered independently');
+assert.equal(app.name, 'Adobe Premiere Pro');
+assert.equal(app.dataset, 'assets/json/premierepro.json');
+assert.equal(app.categories, 'premierepro');
+assert.equal(app.categoryLabel, 'VIDEO EDITING');
+assert.equal(app.icon, 'https://main--federal--adobecom.aem.page/federal/assets/svgs/premiere-pro-64.svg');
+const data = JSON.parse(fs.readFileSync(path.join(root, app.dataset), 'utf8'));
+const records = Object.values(data).flat().filter((item) => item.description);
+const find = (name) => records.find((item) => item.description === name);
+const keys = (name) => find(name).shortcut.map((part) => part.key).join(' ');
+assert.equal(Object.keys(data).length, 12);
+assert.equal(records.length, 193);
+const panelNavigation = data['Panel Navigation (Contextual)'];
+assert.equal(panelNavigation.length, 2);
+assert.equal(panelNavigation[0].shortcut.map((part) => part.key).join(' '), 'Ctrl + Shift + .');
+assert.equal(panelNavigation[1].shortcut.map((part) => part.key).join(' '), 'Ctrl + Shift + ,');
+for (const item of records) {
+  assert.ok(item.description_thai && item.description_thai.trim(), 'Thai description missing: ' + item.description);
+  assert.ok(Array.isArray(item.shortcut) && item.shortcut.length, 'Shortcut missing: ' + item.description);
+  assert.ok(item.shortcut.every((part) => typeof part.key === 'string' && part.key.length), 'Invalid key token: ' + item.description);
+}
+assert.equal(keys('New Sequence'), 'Ctrl + N');
+assert.equal(keys('Open Project'), 'Ctrl + O');
+assert.equal(keys('Export Media'), 'Ctrl + M');
+assert.equal(keys('Add Edit'), 'Ctrl + K');
+assert.equal(keys('Add Marker'), 'M');
+console.log('Premiere Pro dataset regression passed:', records.length, 'shortcuts');

@@ -3,28 +3,352 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=./lab/">
-  <meta name="theme-color" content="#20262d">
-  <meta name="description" content="คลังคีย์ลัดที่อ่านง่าย แยกสีและภาพธีมตามโปรแกรม พร้อมแท็บโปรแกรมของตัวเองและเสียงกดคีย์ 3 มิติ">
   <title>KeyHub Lab — Shortcut Library &amp; 3D Studio</title>
-  <link rel="canonical" href="https://pigzigstudio.github.io/BlenderKeys/lab/">
+  <meta name="description" content="คลังคีย์ลัดที่อ่านง่าย แยกสีและภาพธีมตามโปรแกรม พร้อมแท็บโปรแกรมของตัวเองและเสียงกดคีย์ 3 มิติ">
+  <meta name="theme-color" content="#20262d">
+  <base href="/BlenderKeys/">
+  <link rel="canonical" href="https://pigzigstudio.github.io/BlenderKeys/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KeyHub Lab">
   <meta property="og:locale" content="th_TH">
   <meta property="og:title" content="KeyHub Lab — Shortcut Library &amp; 3D Studio">
   <meta property="og:description" content="คลังคีย์ลัดที่อ่านง่าย แยกสีและภาพธีมตามโปรแกรม พร้อมแท็บโปรแกรมของตัวเองและเสียงกดคีย์ 3 มิติ">
-  <meta property="og:url" content="https://pigzigstudio.github.io/BlenderKeys/lab/">
+  <meta property="og:url" content="https://pigzigstudio.github.io/BlenderKeys/">
   <meta property="og:image" content="https://pigzigstudio.github.io/BlenderKeys/assets/images/hero-abstract-orange.jpg">
   <meta property="og:image:alt" content="KeyHub Lab — interactive shortcut studio">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="KeyHub Lab — Shortcut Library &amp; 3D Studio">
   <meta name="twitter:description" content="คลังคีย์ลัดที่อ่านง่าย แยกสีและภาพธีมตามโปรแกรม พร้อมแท็บโปรแกรมของตัวเองและเสียงกดคีย์ 3 มิติ">
   <meta name="twitter:image" content="https://pigzigstudio.github.io/BlenderKeys/assets/images/hero-abstract-orange.jpg">
-  <script>
-    location.replace('./lab/' + location.search + location.hash);
-  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 80 80%27 fill=%27none%27%3E%3Crect x=%2710%27 y=%2716%27 width=%2760%27 height=%2750%27 rx=%2715%27 fill=%27%23262f3b%27 stroke=%27%23ea7600%27 stroke-width=%274%27/%3E%3Crect x=%2715%27 y=%2721%27 width=%2750%27 height=%2736%27 rx=%2710%27 fill=%27%23f5f7f9%27/%3E%3Cellipse cx=%2731%27 cy=%2738%27 rx=%274.5%27 ry=%276%27 fill=%27%2320262d%27/%3E%3Cellipse cx=%2749%27 cy=%2738%27 rx=%274.5%27 ry=%276%27 fill=%27%2320262d%27/%3E%3Ccircle cx=%2732.5%27 cy=%2735.5%27 r=%271.8%27 fill=%27%23fff%27/%3E%3Ccircle cx=%2750.5%27 cy=%2735.5%27 r=%271.8%27 fill=%27%23fff%27/%3E%3Cpath d=%27M34 46c3 3.5 9 3.5 12 0%27 stroke=%27%2320262d%27 stroke-width=%272.6%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./lab/styles.css?v=32">
 </head>
-<body>
-  <p>กำลังเปิด KeyHub Lab… <a href="./lab/">เปิด KeyHub Lab</a></p>
+<body data-app="blender" data-view="landing">
+  <div class="app-shell">
+    <!-- GRAPHITE SIDEBAR (V1 Style) -->
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#landing" id="brand-home" aria-label="KeyHub Lab home">
+        <span class="brand-mark" style="color:var(--accent);display:grid;place-items:center"><svg viewBox="0 0 80 80" width="40" height="40" fill="none"><rect x="8" y="14" width="64" height="54" rx="16" fill="#262f3b" stroke="currentColor" stroke-width="3.5"/><rect x="14" y="20" width="52" height="38" rx="11" fill="#f5f7f9"/><ellipse cx="31" cy="38" rx="4.5" ry="6" fill="#20262d"/><ellipse cx="49" cy="38" rx="4.5" ry="6" fill="#20262d"/><circle cx="32.5" cy="35.5" r="1.8" fill="#fff"/><circle cx="50.5" cy="35.5" r="1.8" fill="#fff"/><path d="M34 46c3 3.5 9 3.5 12 0" stroke="#20262d" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+        <span class="brand-copy">
+          <strong>KEYHUB LAB</strong>
+          <small>SHORTCUT STUDIO</small>
+        </span>
+      </a>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label-row">
+          <span class="sidebar-label">APPLICATIONS</span>
+          <button type="button" class="sidebar-add-btn" id="new-app-btn" title="สร้างแท็บโปรแกรมของตัวเอง">+ เพิ่ม</button>
+        </div>
+        <nav id="lab-app-switcher" class="app-nav" aria-label="Application libraries"></nav>
+      </div>
+
+      <div class="sidebar-section sidebar-cats">
+        <div class="sidebar-label-row">
+          <span class="sidebar-label">CATEGORIES</span>
+          <button type="button" class="sidebar-text-btn" id="clear-cat-btn">ทั้งหมด</button>
+        </div>
+        <nav id="category-list" class="category-nav" aria-label="Shortcut categories"></nav>
+      </div>
+
+      <a class="fanpage-card" href="https://web.facebook.com/profile.php?id=61558622853306" target="_blank" rel="noopener noreferrer" aria-label="PigZig Facebook Fanpage">
+        <img src="./assets/images/pigzig-fanpage.jpg" alt="PigZig Studio" width="40" height="40">
+        <span class="fanpage-copy">
+          <strong>PigZig Studio</strong>
+          <small>Facebook Fanpage &#8599;</small>
+        </span>
+      </a>
+
+      <div class="sidebar-footer">
+        <button type="button" class="sidebar-io-btn" id="export-json-btn">Export JSON</button>
+        <label class="sidebar-io-btn" for="import-json-input">Import</label>
+        <input type="file" id="import-json-input" accept="application/json,.json" hidden>
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
+    <main class="main-panel">
+            <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+          <button type="button" class="view-pill is-active" data-view-btn="landing">หน้าหลัก</button>
+          <button type="button" class="view-pill" data-view-btn="lab">คลังคีย์ลัด</button>
+          <span class="breadcrumb-divider">/</span>
+          <span class="breadcrumb-current" id="breadcrumb-current">HOME</span>
+        </div>
+        <div class="topbar-right">
+          <label class="sfx-control" aria-label="Keyboard sound">
+            <span class="sfx-dot" id="sfx-dot"></span>
+            <select id="sfx-select">
+              <option value="thock" selected>Thock</option>
+              <option value="click">Clicky</option>
+              <option value="soft">Soft</option>
+              <option value="off">Mute</option>
+            </select>
+          </label>
+        </div>
+      </header>
+
+      <!-- LANDING VIEW -->
+      <section id="view-landing" class="landing-view" aria-label="Welcome">
+        <div class="hero-card"><div class="hero-bg" aria-hidden="true"></div><div class="hero-grid" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div class="hero-copy">
+              <p class="eyebrow"><span></span>INTERACTIVE SHORTCUT STUDIO</p>
+              <h1>KeyHub <em>Lab</em></h1>
+              <p class="hero-lead">คลังคีย์ลัดที่อ่านง่าย แยกสีและธีมตามโปรแกรม พร้อมเสียงกดคีย์แบบ Mechanical และแท็บสร้างคีย์ลัดส่วนตัว</p>
+              <div class="hero-cta">
+                <button type="button" class="btn btn-primary" id="enter-lab-btn">เปิดคลังคีย์ลัด</button>
+                <button type="button" class="btn btn-dark-ghost" id="landing-new-app-btn">+ สร้างแท็บโปรแกรม</button>
+                <button type="button" class="btn btn-dark-ghost" id="hero-sound-btn">ลองฟังเสียง</button>
+              </div>
+              <div class="hero-stats">
+                <span><strong id="stat-apps">3</strong>โปรแกรม</span><i></i>
+                <span><strong id="stat-cats">69</strong>หมวดหมู่</span><i></i>
+                <span><strong id="stat-total">861</strong>คีย์ลัด</span>
+              </div>
+            </div>
+
+            <div class="hero-stage" id="hero-stage" aria-label="Interactive 3D keycap cluster">
+                            <div class="mascot-float" aria-hidden="true">
+                <svg class="mascot-svg" viewBox="0 0 120 120" fill="none">
+                  <circle class="spark s1" cx="18" cy="26" r="3.5" fill="currentColor"/>
+                  <circle class="spark s2" cx="104" cy="22" r="2.8" fill="#fff"/>
+                  <path class="spark s3" d="M102 82l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="currentColor"/>
+                  <rect x="18" y="34" width="84" height="72" rx="22" fill="#12161d" opacity=".45"/>
+                  <rect x="20" y="26" width="80" height="68" rx="20" fill="#262f3b" stroke="currentColor" stroke-width="3"/>
+                  <rect x="26" y="32" width="68" height="50" rx="14" fill="#f5f7f9"/>
+                  <g class="mascot-eyes">
+                    <ellipse cx="47" cy="56" rx="6" ry="8" fill="#20262d"/>
+                    <ellipse cx="73" cy="56" rx="6" ry="8" fill="#20262d"/>
+                    <circle cx="49" cy="53" r="2.2" fill="#fff"/>
+                    <circle cx="75" cy="53" r="2.2" fill="#fff"/>
+                  </g>
+                  <ellipse cx="37" cy="66" rx="5" ry="3" fill="currentColor" opacity=".45"/>
+                  <ellipse cx="83" cy="66" rx="5" ry="3" fill="currentColor" opacity=".45"/>
+                  <path d="M52 68c4 5 12 5 16 0" stroke="#20262d" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M48 16h24" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="60" cy="12" r="4" fill="currentColor"/>
+                </svg>
+              </div>
+              <div class="key-rig" id="key-rig">
+                <div class="key-row">
+                  <button type="button" class="keycap3d key-wide" data-demo-key="Ctrl"><span>Ctrl</span><small>mod</small></button>
+                  <button type="button" class="keycap3d key-wide" data-demo-key="Shift"><span>Shift</span><small>mod</small></button>
+                  <button type="button" class="keycap3d" data-demo-key="Alt"><span>Alt</span><small>opt</small></button>
+                </div>
+                <div class="key-row">
+                  <button type="button" class="keycap3d key-accent" data-demo-key="G"><span>G</span><small>Move</small></button>
+                  <button type="button" class="keycap3d key-accent" data-demo-key="R"><span>R</span><small>Rotate</small></button>
+                  <button type="button" class="keycap3d key-accent" data-demo-key="S"><span>S</span><small>Scale</small></button>
+                </div>
+                <div class="key-row">
+                  <button type="button" class="keycap3d key-space" data-demo-key="Space"><span>Space</span><small>Test Sound</small></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">CHOOSE A LIBRARY</span>
+            <h2>เลือกโปรแกรม</h2>
+          </div>
+        </div>
+        <div class="app-cards" id="landing-app-cards" aria-label="Choose application library"></div>
+      </section>
+
+      <!-- LIBRARY VIEW (CLEAN V1-STYLE CATEGORY READING VIEW) -->
+      <section id="view-lab" class="library-view" aria-label="Shortcut library" hidden>
+        <div class="app-banner" id="app-banner">
+          <div class="app-banner-media" id="app-banner-media" aria-hidden="true"></div>
+          <div class="app-banner-shade" aria-hidden="true"></div>
+          <div class="app-banner-content">
+            <div class="banner-title-group">
+              <div class="banner-mascot" aria-hidden="true">
+  <svg viewBox="0 0 80 80" fill="none">
+    <rect x="10" y="16" width="60" height="50" rx="15" fill="#262f3b" stroke="currentColor" stroke-width="2.5"/>
+    <rect x="15" y="21" width="50" height="36" rx="10" fill="#f5f7f9"/>
+    <g class="mascot-eyes">
+      <ellipse cx="31" cy="38" rx="4.2" ry="5.5" fill="#20262d"/>
+      <ellipse cx="49" cy="38" rx="4.2" ry="5.5" fill="#20262d"/>
+      <circle cx="32.5" cy="36" r="1.6" fill="#fff"/>
+      <circle cx="50.5" cy="36" r="1.6" fill="#fff"/>
+    </g>
+    <path d="M34 46c3 3.5 9 3.5 12 0" stroke="#20262d" stroke-width="2.4" stroke-linecap="round"/>
+  </svg>
+</div>
+              <div>
+              <span class="banner-badge" id="banner-badge">DEFAULT KEYMAP</span>
+              <h1 id="banner-title">Blender</h1>
+              <p id="banner-desc"></p>
+              </div>
+            </div>
+            <div class="banner-actions">
+              <button type="button" class="btn btn-dark-ghost btn-small" id="random-btn">สุ่มคีย์</button>
+              <button type="button" class="btn btn-primary btn-small" id="open-add-key-btn" hidden>+ เพิ่มคีย์</button>
+              <button type="button" class="btn btn-danger-ghost btn-small" id="delete-app-btn" hidden>ลบแท็บ</button>
+            </div>
+          </div>
+        </div>
+
+        <section id="mouse-legend" class="mouse-legend" aria-label="Mouse icon guide">
+          <span class="mouse-legend-label">สัญลักษณ์เมาส์</span>
+          <div class="mouse-legend-items">
+            <div class="mouse-item"><img src="./assets/icon/LMB_1.svg" alt="LMB"><span>คลิกซ้าย<small>LMB</small></span></div>
+            <div class="mouse-item"><img src="./assets/icon/MMB_1.svg" alt="MMB"><span>คลิกกลาง/ล้อ<small>MMB</small></span></div>
+            <div class="mouse-item"><img src="./assets/icon/RMB_1.svg" alt="RMB"><span>คลิกขวา<small>RMB</small></span></div>
+            <div class="mouse-item"><img src="./assets/icon/Drag_1.svg" alt="Drag"><span>ลากเมาส์<small>DRAG</small></span></div>
+            <div class="mouse-item"><img src="./assets/icon/LMB_2.svg" alt="LMB Drag"><span>ซ้ายค้าง+ลาก<small>LMB + DRAG</small></span></div>
+            <div class="mouse-item"><img src="./assets/icon/RMB_2.svg" alt="RMB Drag"><span>ขวาค้าง+ลาก<small>RMB + DRAG</small></span></div>
+          </div>
+        </section>
+
+        <div class="search-panel">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <input type="search" id="lab-search" placeholder="ค้นหาชื่อคำสั่ง คำอธิบายภาษาไทย หรือปุ่มคีย์ลัด…" autocomplete="off">
+            <kbd class="search-hint">/</kbd>
+            <button type="button" class="search-clear" id="search-clear-btn" aria-label="Clear search" hidden>×</button>
+          </div>
+          <div class="search-meta">
+            <label class="conflict-toggle">
+              <input type="checkbox" id="filter-conflicts">
+              <span>คีย์ใช้ร่วมกัน <em id="conflict-total-badge">0</em></span>
+            </label>
+            <span class="result-count" id="result-count">—</span>
+          </div>
+        </div>
+
+        <div class="shortcut-sections" id="shortcut-list" aria-live="polite"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- DETAIL DRAWER (Only opens when user clicks a shortcut) -->
+  <div class="drawer-backdrop" id="detail-drawer" hidden>
+    <aside class="drawer-card" role="dialog" aria-modal="true" aria-labelledby="insp-title">
+      <div class="insp-head">
+        <span class="insp-cat" id="insp-cat"></span>
+        <button type="button" class="icon-close" id="close-detail-btn" aria-label="Close">×</button>
+      </div>
+      <h2 id="insp-title"></h2>
+      <p class="insp-thai" id="insp-thai"></p>
+      <p class="insp-note" id="insp-note" hidden></p>
+
+      <div class="insp-block">
+        <span class="block-label">คีย์ลัด</span>
+        <div class="chip-row" id="insp-current-chips"></div>
+      </div>
+
+      <div class="insp-block" id="insp-conflicts-block" hidden>
+        <span class="block-label">คำสั่งที่ใช้ปุ่มร่วมกันในโปรแกรมนี้</span>
+        <div class="collision-list" id="insp-conflicts-list"></div>
+      </div>
+
+      <div class="insp-footer-actions">
+        <button type="button" class="btn btn-primary btn-small" id="copy-combo-btn">คัดลอกคีย์</button>
+        <button type="button" class="btn btn-danger-ghost btn-small" id="delete-entry-btn" hidden>ลบคีย์นี้</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- CREATE CUSTOM APP MODAL -->
+  <div class="modal-backdrop" id="app-modal" hidden>
+    <form class="modal-card" id="create-app-form" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <h2 id="modal-title">สร้างแท็บโปรแกรมใหม่</h2>
+        <button type="button" class="icon-close" id="modal-close-btn" aria-label="Close">×</button>
+      </div>
+      <label class="field">
+        <span>ชื่อโปรแกรม</span>
+        <input type="text" id="app-name-input" placeholder="เช่น Photoshop, Figma, AutoCAD" required maxlength="32">
+      </label>
+      <label class="field">
+        <span>คำอธิบายสั้น ๆ</span>
+        <input type="text" id="app-desc-input" placeholder="เช่น แต่งภาพ, Retouch &amp; Layers" maxlength="80">
+      </label>
+      <div class="field">
+        <span>สีประจำโปรแกรม</span>
+        <div class="color-row">
+          <input type="color" id="app-color-input" value="#31a8ff" aria-label="Pick brand color">
+          <div class="preset-swatches" id="color-presets"></div>
+        </div>
+      </div>
+      <label class="field">
+        <span>ลิงก์ภาพปก (ไม่บังคับ)</span>
+        <input type="url" id="app-image-url" placeholder="https://... หรือเว้นว่างเพื่อใช้ธีมสี">
+      </label>
+      <label class="field">
+        <span>หรืออัปโหลดภาพปกจากเครื่อง (ไม่เกิน 1.5MB)</span>
+        <input type="file" id="app-image-file" accept="image/*">
+      </label>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="modal-cancel-btn">ยกเลิก</button>
+        <button type="submit" class="btn btn-primary">สร้างแท็บและเปิดใช้งาน</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- ADD SHORTCUT MODAL (Only opens when user clicks + เพิ่มคีย์ inside a custom tab) -->
+  <div class="modal-backdrop" id="add-key-modal" hidden>
+    <form class="modal-card" id="add-key-form" role="dialog" aria-modal="true" aria-labelledby="add-key-title">
+      <div class="modal-head">
+        <h2 id="add-key-title">เพิ่มคีย์ลัดใหม่</h2>
+        <button type="button" class="icon-close" id="close-add-key-btn" aria-label="Close">×</button>
+      </div>
+      <label class="field">
+        <span>หมวดหมู่</span>
+        <input type="text" id="new-key-cat" list="cat-datalist" placeholder="เช่น Tools, General" required>
+        <datalist id="cat-datalist"></datalist>
+      </label>
+      <label class="field">
+        <span>ชื่อคำสั่ง (English)</span>
+        <input type="text" id="new-key-en" placeholder="เช่น Smart Fill" required>
+      </label>
+      <label class="field">
+        <span>คำอธิบาย (ภาษาไทย)</span>
+        <input type="text" id="new-key-th" placeholder="เช่น เทสีพื้นที่ปิดอัตโนมัติ">
+      </label>
+      <label class="field">
+        <span>โน้ตบริบท (ไม่บังคับ)</span>
+        <input type="text" id="new-key-note" placeholder="เช่น ใช้ได้เฉพาะ Edit Mode">
+      </label>
+      <div class="field">
+        <span>ชุดคีย์ (กดปุ่มบันทึกแล้วกดคีย์จริง)</span>
+        <button type="button" class="btn btn-record btn-small" id="new-key-record-btn">กดเพื่อบันทึกปุ่ม...</button>
+        <div class="record-preview" id="new-key-preview" hidden></div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="cancel-add-key-btn">ยกเลิก</button>
+        <button type="submit" class="btn btn-primary">บันทึกคีย์</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- STICKY COMBO BAR -->
+  <footer class="sticky-combo" id="sticky-combo" aria-label="Active key combo bar">
+    <div class="combo-left">
+      <span class="combo-label">ACTIVE COMBO</span>
+      <div class="combo-chips" id="combo-chips">
+        <span class="combo-placeholder">กดปุ่มใด ๆ หรือคลิกคีย์ลัดเพื่อทดสอบเสียง</span>
+      </div>
+    </div>
+    <div class="combo-status" id="combo-status">เสียงเปิดอยู่ (Thock)</div>
+    <button type="button" class="btn btn-small btn-ghost" id="combo-clear-btn">ล้าง</button>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./lab/app.js?v=32"></script>
+  <div id="pigzig-buddy" class="pz-buddy" role="button" tabindex="0" aria-label="PigZig floating buddy" title="Drag, throw, or double-click to dock">
+    <span class="pz-space-orbit" aria-hidden="true"><i></i><i></i><i></i></span><div class="pz-buddy-sparks" aria-hidden="true"></div>
+    <span class="pz-buddy-bubble" id="pz-buddy-bubble" aria-hidden="true"></span>
+    <img class="pz-buddy-img" id="pz-buddy-img" src="./assets/images/pigzig-profile.png" alt="PigZig" draggable="false">
+  </div>
 </body>
 </html>

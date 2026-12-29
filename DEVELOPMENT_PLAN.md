@@ -45,3 +45,13 @@
 - No unsupported command is presented as a keyboard shortcut.
 - Existing datasets and app switching remain intact.
 - Every verification claim is backed by a fresh command or browser result.
+
+
+## Current execution status — 2026-12-29
+- The website, shared renderer, application registry, and app switching are already implemented. They are maintenance-complete for the current task; do not treat them as pending development or repeat UI QA without a UI change or concrete defect.
+- Current library inventory is 8 apps / 121 categories / 1,500 records: Blender 443; CorelDRAW 2020 158; Illustrator 261; Photoshop 175; After Effects 91; Premiere Pro 193; AutoCAD 2026 130; SketchUp 2026 49.
+- Latest recorded verification: Node regression 34/34 passed; structural scan 0 missing Thai descriptions and 0 malformed key arrays; `git diff --check` exit 0 (line-ending normalization warnings only).
+- Continue with the plan's actual remaining data work: (1) Illustrator workflow-gap audit, checking existing records before adding official default Windows mappings; (2) CorelDRAW 2020 workflow-gap audit, excluding undocumented default bindings; (3) Blender task-based core-workflow gap audit with editor/mode scoping.
+- Preserve existing records and independent app datasets. Keep contextual controls, mouse gestures, command aliases, and panel actions clearly distinguished from standalone keyboard shortcuts.
+- Verification above is inherited from the latest recorded run; rerun appropriate tests after the next dataset modification. Latest data-only browser QA remains NOT VERIFIED; no UI change is planned.
+- No commit, push, publish, or deployment performed.

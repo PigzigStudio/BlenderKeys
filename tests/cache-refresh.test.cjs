@@ -12,11 +12,13 @@ assert.ok(fs.existsSync(workerPath), "the cache-aware service worker must exist"
 const checker = fs.readFileSync(checkerPath, "utf8");
 const worker = fs.readFileSync(workerPath, "utf8");
 
-assert.match(html, /<meta http-equiv="refresh" content="0; url=\.\/lab\/">/i, "the root page must redirect to KeyHub Lab");
-assert.match(html, /location\.replace\('\.\/lab\/' \+ location\.search \+ location\.hash\)/, "the redirect must preserve query and hash while keeping the Pages subpath relative");
-const labStylesVersion = labHtml.match(/href="\.\/styles\.css\?v=(\d+)"/)?.[1];
-assert.equal(labStylesVersion, "30", "Lab CSS must use cache-busted version 30");
-assert.ok(labHtml.includes(`./app.js?v=${labStylesVersion}`), "Lab JavaScript must use the same cache-busted version");
+assert.match(html, /<base href="\/BlenderKeys\/">/, "root must use the GitHub Pages project base URL");
+assert.match(html, /<main class="main-panel">/, "root must serve the actual KeyHub interface");
+assert.doesNotMatch(html, /http-equiv="refresh"|location\.replace\(['"]\.\/lab\//, "root must not redirect to /lab/");
+assert.match(html, /href="\.\/lab\/styles\.css\?v=32"/, "root stylesheet must be cache-busted");
+assert.match(html, /src="\.\/lab\/app\.js\?v=32"/, "root app module must be cache-busted");
+assert.match(labHtml, /noindex,follow/, "/lab must remain a noindex compatibility route");
+assert.match(labHtml, /location\.replace\("\.\.\/" \+ location\.search \+ location\.hash\)/, "/lab must redirect to root");
 assert.match(checker, /navigator\.serviceWorker\.register\(["']\.\/sw\.js["']/, "the refresh checker must register the service worker");
 assert.match(checker, /cache:\s*["']no-store["']/, "version checks must bypass the browser HTTP cache");
 assert.match(checker, /setInterval\(checkForUpdate/, "open tabs must periodically check for a new release");
