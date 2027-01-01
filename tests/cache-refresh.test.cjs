@@ -16,8 +16,10 @@ const worker = fs.readFileSync(workerPath, "utf8");
 assert.match(html, /<base href="\/BlenderKeys\/">/, "root must use the GitHub Pages project base URL");
 assert.match(html, /<main class="main-panel">/, "root must serve the actual KeyHub interface");
 assert.doesNotMatch(html, /http-equiv="refresh"|location\.replace\(['"]\.\/lab\//, "root must not redirect to /lab/");
-assert.match(html, /href="\.\/lab\/styles\.css\?v=32"/, "root stylesheet must be cache-busted");
-assert.match(html, /src="\.\/lab\/app\.js\?v=32"/, "root app module must be cache-busted");
+assert.match(html, /href="\.\/lab\/styles\.css\?v=33"/, "root stylesheet must be cache-busted");
+assert.match(html, /src="\.\/lab\/app\.js\?v=33"/, "root app module must be cache-busted");
+assert.match(html, /src="\.\/assets\/scripts\/cache-refresh\.js\?v=20270101-4"[^>]*data-app-version="20270101-4"/, "root must load the cache refresh checker with its release version");
+assert.ok(html.indexOf("assets/scripts/cache-refresh.js") < html.indexOf("lab/app.js"), "cache refresh must load before the app module");
 assert.match(labHtml, /noindex,follow/, "/lab must remain a noindex compatibility route");
 assert.match(labHtml, /location\.replace\("\.\.\/" \+ location\.search \+ location\.hash\)/, "/lab must redirect to root");
 assert.match(checker, /navigator\.serviceWorker\.register\(["']\.\/sw\.js["']/, "the refresh checker must register the service worker");
@@ -28,7 +30,10 @@ assert.match(worker, /request\.mode\s*===\s*["']navigate["']/, "the worker must 
 assert.match(worker, /cache:\s*["']no-store["']/, "the worker must fetch app resources without stale HTTP cache entries");
 assert.match(worker, /cache\.match\(request,\s*\{\s*ignoreSearch:\s*true\s*\}\)/, "offline lookup must ignore tracking query strings");
 assert.match(worker, /cacheKeyUrl\.search\s*=\s*[""]/, "cached resources must use query-free canonical keys");
-assert.match(worker, /keyhub-runtime-20270101-3/, "the runtime cache version must advance");
+assert.match(worker, /keyhub-runtime-20270101-4/, "the runtime cache version must advance");
+const appSource = fs.readFileSync(path.join(root, "lab/app.js"), "utf8");
+assert.match(appSource, /function resolveProjectAsset\(/, "module assets must resolve from the module URL");
+assert.doesNotMatch(appSource, /src=\.\.\/assets\//, "app markup must not embed parent-relative paths under the /BlenderKeys/ base");
 
 (async () => {
   const listeners = {};

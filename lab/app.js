@@ -21,6 +21,16 @@ import { createSfxEngine } from "./sfx.mjs";
 const STORAGE_CUSTOM_KEY = "keyhub-lab-custom-apps-v1";
 const STORAGE_SFX_KEY = "keyhub-lab-sfx-v1";
 
+// Resolve project files from this module so they keep working under the
+// GitHub Pages project base (/BlenderKeys/) and from any in-app browser.
+function resolveProjectAsset(value) {
+  const raw = String(value || "").trim();
+  if (!raw) return "";
+  if (/^(data:|blob:|https?:)/i.test(raw)) return raw;
+  const rel = raw.replace(/^\.\.\//, "").replace(/^\.\//, "").replace(/^\/+/, "");
+  return new URL("../" + rel, import.meta.url).href;
+}
+
 const BUILTIN_META = {
   blender: {
     color: "#ea7600",
@@ -31,13 +41,13 @@ const BUILTIN_META = {
   coreldraw: {
     color: "#1b9e4b",
     surface: "#0e2015",
-    image: "../assets/images/coreldraw-hero.jpg",
+    image: resolveProjectAsset("assets/images/coreldraw-hero.jpg"),
     desc: "Vector Drawing, Text, Align/Distribute, Fill & Outline (2020)",
   },
   illustrator: {
     color: "#ff9a00",
     surface: "#2a1205",
-    image: "../assets/images/illustrator-hero.png",
+    image: resolveProjectAsset("assets/images/illustrator-hero.png"),
     desc: "Paths, Clipping Masks, Live Paint, Typography & Panels",
   },
   photoshop: {
@@ -216,7 +226,7 @@ function getAppMeta(app) {
   return {
     color: app.color || "#31a8ff",
     surface: app.surface || "#0d1824",
-    image: app.image || "",
+    image: resolveProjectAsset(app.image || ""),
     desc: app.label || "Custom shortcut library",
   };
 }
@@ -363,17 +373,19 @@ function getAppCardArtwork(id) {
 function getAppCardBadge(app, meta) {
   const tag = app.id === "blender" ? "3D" : app.id === "coreldraw" ? "VECTOR" : app.id === "illustrator" ? "ADOBE" : app.id === "photoshop" ? "RASTER" : "CUSTOM";
   let inner = "";
-  if (app.id === "blender") {
-    inner = "<img src=../assets/images/icon-blender.svg alt=Blender width=46 height=46>";
-  } else if (app.id === "coreldraw") {
-    inner = "<img src=../assets/images/icon-coreldraw.svg alt=CorelDRAW width=46 height=46>";
-  } else if (app.id === "illustrator") {
-    inner = "<img src=../assets/images/icon-illustrator.svg alt=Illustrator width=46 height=46>";
-  } else if (app.id === "photoshop") {
-    inner = "<img src=../assets/images/icon-photoshop.svg alt=Photoshop width=46 height=46>";
+  const iconFiles = {
+    blender: "icon-blender.svg",
+    coreldraw: "icon-coreldraw.svg",
+    illustrator: "icon-illustrator.svg",
+    photoshop: "icon-photoshop.svg",
+  };
+  if (iconFiles[app.id]) {
+    const src = resolveProjectAsset("assets/images/" + iconFiles[app.id]);
+    const alt = String(app.name || app.id).replace(/"/g, "&quot;");
+    inner = `<img src="${src}" alt="${alt}" width="46" height="46">`;
   } else {
-    const letters = (app.name || "AP").trim().slice(0, 2).toUpperCase();
-    inner = "<span class=app-card-monogram>" + letters + "</span>";
+    const letters = String(app.name || "AP").trim().slice(0, 2).toUpperCase().replace(/[<>&]/g, "");
+    inner = `<span class="app-card-monogram">${letters}</span>`;
   }
   return { tag, inner };
 }
@@ -1257,8 +1269,8 @@ function syncApplicationBrandIcons() {
   const apps = allApps();
   const iconSource = (app) => {
     if (!app?.icon) return "";
-    if (app.icon.startsWith("data:") || app.icon.startsWith("http")) return app.icon;
-    return new URL("../" + app.icon, import.meta.url).href;
+    if (app.icon.startsWith("http") || app.icon.startsWith("data:")) return app.icon;
+    return resolveProjectAsset(app.icon);
   };
   for (const [index, button] of [...el.labAppSwitcher.querySelectorAll(".app-btn")].entries()) {
     const app = apps[index];
