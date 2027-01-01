@@ -1,4 +1,4 @@
-const CACHE_NAME = "keyhub-runtime-20270101-2";
+const CACHE_NAME = "keyhub-runtime-20270101-3";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(self.skipWaiting());
@@ -23,16 +23,28 @@ self.addEventListener("fetch", (event) => {
   const isAppCodeOrData = /\/assets\/(css|scripts|json)\//.test(url.pathname);
   if (!isDocument && !isAppCodeOrData) return;
 
+  // Tracking parameters must not create separate offline cache entries.
+  const cacheKeyUrl = new URL(request.url);
+  cacheKeyUrl.search = "";
+  cacheKeyUrl.hash = "";
+
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     const freshUrl = new URL(request.url);
     freshUrl.searchParams.set("__keyhub_fresh", String(Date.now()));
     try {
       const response = await fetch(freshUrl.href, { cache: "no-store", credentials: "same-origin" });
-      if (response.ok) await cache.put(request, response.clone());
+      if (response.ok) {
+        const cacheRequest = new Request(cacheKeyUrl.href, {
+          method: "GET",
+          headers: request.headers,
+          credentials: "same-origin",
+        });
+        await cache.put(cacheRequest, response.clone());
+      }
       return response;
     } catch (error) {
-      const cachedResponse = await caches.match(request);
+      const cachedResponse = await cache.match(request, { ignoreSearch: true });
       if (cachedResponse) return cachedResponse;
       throw error;
     }

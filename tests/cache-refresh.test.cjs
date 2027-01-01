@@ -1,6 +1,7 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
+const vm = require("node:vm");
 
 const root = path.resolve(__dirname, "..");
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
@@ -25,6 +26,36 @@ assert.match(checker, /setInterval\(checkForUpdate/, "open tabs must periodicall
 assert.match(checker, /location\.replace/, "a newer release must trigger a cache-busted navigation");
 assert.match(worker, /request\.mode\s*===\s*["']navigate["']/, "the worker must intercept document navigations");
 assert.match(worker, /cache:\s*["']no-store["']/, "the worker must fetch app resources without stale HTTP cache entries");
-assert.match(worker, /caches\.match/, "the worker must retain an offline fallback");
+assert.match(worker, /cache\.match\(request,\s*\{\s*ignoreSearch:\s*true\s*\}\)/, "offline lookup must ignore tracking query strings");
+assert.match(worker, /cacheKeyUrl\.search\s*=\s*[""]/, "cached resources must use query-free canonical keys");
+assert.match(worker, /keyhub-runtime-20270101-3/, "the runtime cache version must advance");
 
-console.log("Cache refresh regression checks passed.");
+(async () => {
+  const listeners = {};
+  const entries = new Map();
+  let offline = false;
+  const cache = {
+    async put(request, response) { entries.set(new URL(request.url).pathname, response); },
+    async match(request, options) {
+      assert.equal(options.ignoreSearch, true);
+      return entries.get(new URL(request.url).pathname);
+    },
+  };
+  const self = { location: { origin: "https://example.test" }, addEventListener: (name, fn) => { listeners[name] = fn; }, clients: { claim: async () => {} }, skipWaiting: async () => {} };
+  vm.runInNewContext(worker, {
+    self, URL, Request, Response, Headers, Date,
+    caches: { open: async () => cache, keys: async () => [], delete: async () => true },
+    fetch: async () => { if (offline) throw new Error("offline"); return new Response("cached homepage", { status: 200 }); },
+  });
+  async function request(url) {
+    let responsePromise;
+    listeners.fetch({ request: { url, method: "GET", mode: "navigate", headers: new Headers(), credentials: "same-origin" }, respondWith(value) { responsePromise = value; } });
+    return responsePromise;
+  }
+  await request("https://example.test/BlenderKeys/?fbclid=first");
+  assert.ok(entries.has("/BlenderKeys/"), "successful tracked navigation must be stored under a clean URL");
+  offline = true;
+  const fallback = await request("https://example.test/BlenderKeys/?fbclid=second&_aem=share");
+  assert.equal(await fallback.text(), "cached homepage", "a different tracking query must use the cached homepage offline");
+  console.log("Cache refresh regression checks passed, including tracked-query offline fallback.");
+})().catch((error) => { console.error(error); process.exitCode = 1; });
