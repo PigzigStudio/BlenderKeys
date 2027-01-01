@@ -758,3 +758,52 @@ Sources:
 - Next work follows `DEVELOPMENT_PLAN.md`: audit remaining Illustrator workflow gaps against official Windows defaults, then CorelDRAW 2020 workflows, then Blender core workflows. Add only source-verified default mappings; preserve contextual notes and avoid duplicate records.
 - Browser interaction/pixel QA: NOT VERIFIED for the latest data-only batch; no UI changes were made. No commit, push, publish, or deployment performed.
 - This entry records the latest verified project state from the existing regression and structural-scan evidence; those checks were not rerun during this documentation-only update.
+
+
+## 2027-01-01 — Facebook tracking-link compatibility
+- Added an early URL cleanup script that removes known Facebook/share and advertising tracking parameters (`fbclid`, `mibextid`, `utm_*`, and common ad-click IDs) while preserving application query parameters and URL fragments.
+- Loaded the cleanup script on both the current root homepage and the legacy `/lab/` redirect, so tracking parameters are removed before application startup or redirect.
+- Bumped the service-worker cache namespace to `keyhub-runtime-20270101-1` so clients can retire the prior runtime cache when the updated worker activates.
+- Added `tests/tracking-params.test.cjs` to verify removal, preservation, case-insensitive matching, and both route integrations.
+- Validation: full Node regression suite passed **35/35** (0 failures); the new tracking-parameter test passed; `node --check assets/scripts/clean-tracking-params.js` passed; `git diff --check` exited 0 (existing LF/CRLF normalization warnings only).
+- Live Facebook in-app-browser testing and deployment are NOT VERIFIED. No commit, push, publish, or deployment performed.
+
+
+## 2027-01-01 — Facebook tracking-link follow-up verification
+- Rebound the existing BlenderKeys workspace and reviewed `AGENTS.md`, the tracking cleanup script, root and legacy HTML entry points, service worker, focused regression, and existing Git worktree state.
+- Re-ran `node --test tests/*.test.cjs tests/*.test.mjs`: 35/35 passed, 0 failed. `node --check assets/scripts/clean-tracking-params.js` passed; `git diff --check` exited 0 with line-ending normalization warnings only.
+- Confirmed the public homepage is reachable, but the public script URL could not be inspected through the available web reader. Local changes remain uncommitted/unpushed; no published-version or Facebook in-app-browser verification is available.
+- Deployment is intentionally not performed: project `AGENTS.md` explicitly prohibits commit, push, publish, or deploy without explicit user authorization. Existing unrelated worktree changes and untracked QA artifacts were preserved.
+- Next required decision: user authorization to publish the existing pending website changes. After publication, verify the live script response and test the Facebook in-app browser on a phone. No product code changed in this verification-only round.
+
+
+## 2027-01-01 — Facebook tracking-link parameter coverage
+- Inspected the exact Facebook URL supplied for the mobile issue. It contains both `fbclid` and `_aem`; the existing cleanup list handled `fbclid` but omitted `_aem`.
+- Added `_aem` to the tracking-parameter allowlist in `assets/scripts/clean-tracking-params.js` so it is removed together with Facebook click IDs while preserving functional query parameters and the URL fragment.
+- Updated `tests/tracking-params.test.cjs` to reproduce the supplied parameter combination (`fbclid`, `_aem`, `utm_source`) and assert that only the functional `view=lab` parameter and fragment remain.
+- Validation: full Node regression suite 35/35 passed; `node --check assets/scripts/clean-tracking-params.js` passed; `git diff --check` exited 0 with existing LF/CRLF normalization warnings.
+- Live script delivery and Facebook in-app-browser behavior remain NOT VERIFIED. Public page reader can load the homepage but cannot inspect the script resource. No commit, push, publish, or deployment performed; explicit authorization remains required by project policy.
+
+
+## 2027-01-01 — Facebook tracking cleanup final local verification
+- Re-read `AGENTS.md`, `PROGRESS.md`, `HANDOFF_BLENDER.md`, the cleanup script, both HTML entry points, service worker, focused test, and current Git status.
+- Confirmed the root page loads `assets/scripts/clean-tracking-params.js` before application scripts; the legacy `/lab/` page loads it before composing its redirect. The cleanup script removes `fbclid`, `_aem`, and other known tracking keys while retaining functional query keys and URL fragments.
+- Full regression suite: `node --test tests/*.test.cjs tests/*.test.mjs` — 35/35 passed, 0 failed. JavaScript syntax checks for the cleanup script and `sw.js` passed. `git diff --check` exited 0; only existing LF/CRLF normalization warnings were emitted.
+- No product code changed in this verification-only round. Existing modified and untracked worktree files were preserved. No commit, push, publish, or deploy performed.
+- Live deployment and Facebook in-app-browser behavior remain NOT VERIFIED. Two earlier attempts to inspect the published script were unsuccessful; do not repeat the same reader attempt. The project policy still requires explicit authorization before publication.
+
+
+## 2027-01-01 — Facebook tracking compatibility: round 7 final verification
+- Rechecked the active project instructions, latest progress, Blender handoff, root/legacy entry points, tracking cleanup script, focused regression, and existing worktree state.
+- Full Node regression: `node --test tests/*.test.cjs tests/*.test.mjs` — 35/35 passed, 0 failed. `node --check assets/scripts/clean-tracking-params.js` and `node --check sw.js` passed; `git diff --check` exited 0 with existing LF/CRLF warnings.
+- Independent PowerShell assertions confirmed the root cleanup script executes before the app module and the legacy `/lab/` cleanup script executes before redirect.
+- No product code changed in this verification round. Existing modified and untracked files were preserved; no commit, push, publish, deploy, process restart, or process termination performed.
+- Public deployment and Facebook in-app-browser testing on a physical phone remain NOT VERIFIED. Earlier public-script inspection attempts already failed twice; do not repeat the same reader approach. Project policy requires explicit authorization before publication.
+- STATUS: DONE for local verification; release/device acceptance remains pending user authorization and a real-device check.
+
+
+## 2027-01-01 — Facebook tracking cleanup commit verification
+- User explicitly authorized committing the existing Facebook tracking-link fix. Reviewed the current worktree and staged only the relevant files; unrelated modifications and QA artifacts are to remain untouched.
+- Confirmed the root and legacy entry points load the cleanup script before application startup/redirect. The service-worker cache identifier is advanced to `keyhub-runtime-20270101-1` so clients request the refreshed runtime cache.
+- Full regression: `node --test tests/*.test.cjs tests/*.test.mjs` — 35/35 passed, 0 failed. `node --check assets/scripts/clean-tracking-params.js`, `node --check sw.js`, and `git diff --check` passed (line-ending normalization warnings only).
+- Commit is local only. No push, publish, deploy, process restart, or physical Facebook in-app-browser test was performed. Live deployment/device acceptance remains NOT VERIFIED.

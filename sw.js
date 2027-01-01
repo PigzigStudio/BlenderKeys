@@ -1,4 +1,4 @@
-const CACHE_NAME = "keyhub-runtime-20261227-1";
+const CACHE_NAME = "keyhub-runtime-20270101-1";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(self.skipWaiting());
