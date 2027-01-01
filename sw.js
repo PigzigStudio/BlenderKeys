@@ -1,4 +1,4 @@
-const CACHE_NAME = "keyhub-runtime-20270101-4";
+const CACHE_NAME = "keyhub-runtime-20270101-5";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(self.skipWaiting());
@@ -27,26 +27,52 @@ self.addEventListener("fetch", (event) => {
   const cacheKeyUrl = new URL(request.url);
   cacheKeyUrl.search = "";
   cacheKeyUrl.hash = "";
+  const cacheRequest = new Request(cacheKeyUrl.href, {
+    method: "GET",
+    headers: request.headers,
+    credentials: "same-origin",
+  });
 
-  event.respondWith((async () => {
-    const cache = await caches.open(CACHE_NAME);
-    const freshUrl = new URL(request.url);
-    freshUrl.searchParams.set("__keyhub_fresh", String(Date.now()));
-    try {
-      const response = await fetch(freshUrl.href, { cache: "no-store", credentials: "same-origin" });
-      if (response.ok) {
-        const cacheRequest = new Request(cacheKeyUrl.href, {
-          method: "GET",
-          headers: request.headers,
-          credentials: "same-origin",
-        });
-        await cache.put(cacheRequest, response.clone());
+  const cachePromise = caches.open(CACHE_NAME);
+
+  if (isDocument) {
+    event.respondWith((async () => {
+      const cache = await cachePromise;
+      try {
+        // Revalidate with the server; HTTP 304 keeps repeat visits fast.
+        const response = await fetch(request.url, { cache: "no-cache", credentials: "same-origin" });
+        if (response.ok) await cache.put(cacheRequest, response.clone());
+        return response;
+      } catch (error) {
+        const cachedResponse = await cache.match(cacheRequest, { ignoreSearch: true });
+        if (cachedResponse) return cachedResponse;
+        throw error;
       }
+    })());
+    return;
+  }
+
+  // App code/data: return the cached copy immediately for fast mobile loads,
+  // then refresh it in the background (conditional request, usually HTTP 304).
+  const cachedPromise = cachePromise.then((cache) => cache.match(cacheRequest, { ignoreSearch: true }));
+  const refreshPromise = cachePromise.then(async (cache) => {
+    try {
+      const response = await fetch(request.url, { cache: "no-cache", credentials: "same-origin" });
+      if (response.ok) await cache.put(cacheRequest, response.clone());
       return response;
-    } catch (error) {
-      const cachedResponse = await cache.match(request, { ignoreSearch: true });
-      if (cachedResponse) return cachedResponse;
-      throw error;
+    } catch {
+      return null;
     }
+  });
+  event.respondWith((async () => {
+    const cachedResponse = await cachedPromise;
+    if (cachedResponse) return cachedResponse;
+    const fresh = await refreshPromise;
+    if (fresh) return fresh;
+    throw new Error("offline and not cached");
+  })());
+  event.waitUntil((async () => {
+    const cachedResponse = await cachedPromise;
+    if (cachedResponse) await refreshPromise;
   })());
 });
