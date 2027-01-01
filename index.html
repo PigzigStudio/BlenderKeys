@@ -8,6 +8,23 @@
   <meta name="theme-color" content="#20262d">
   <base href="/BlenderKeys/">
   <script src="./assets/scripts/clean-tracking-params.js"></script>
+  <script>
+    (() => {
+      let reported = false;
+      function reportRuntimeError(event) {
+        if (reported) return;
+        reported = true;
+        const detail = event && event.message ? event.message : (event && event.reason && event.reason.message) || "ไม่ทราบสาเหตุ";
+        const panel = document.createElement("div");
+        panel.setAttribute("role", "alert");
+        panel.style.cssText = "position:fixed;z-index:2147483647;left:12px;right:12px;top:12px;padding:14px 16px;border:1px solid #d97706;border-radius:10px;background:#fff7ed;color:#7c2d12;font:14px/1.5 system-ui,sans-serif;overflow-wrap:anywhere;";
+        panel.textContent = "เว็บไซต์เริ่มทำงานไม่สำเร็จ กรุณาโหลดหน้าใหม่ หากยังพบปัญหาให้แจ้งข้อความนี้: " + detail;
+        (document.body || document.documentElement).appendChild(panel);
+      }
+      window.addEventListener("error", reportRuntimeError);
+      window.addEventListener("unhandledrejection", reportRuntimeError);
+    })();
+  </script>
   <link rel="canonical" href="https://pigzigstudio.github.io/BlenderKeys/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KeyHub Lab">

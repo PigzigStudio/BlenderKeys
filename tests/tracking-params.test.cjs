@@ -23,4 +23,17 @@ assert.match(html, /assets\/scripts\/clean-tracking-params\.js/);
 assert.match(legacy, /assets\/scripts\/clean-tracking-params\.js/);
 assert.match(legacy, /location\.replace\("\.\.\/" \+ location\.search \+ location\.hash\)/);
 
-console.log("Facebook and campaign tracking parameter cleanup checks passed.");
+const blockedHistoryWindow = {
+  location: { href: "https://example.test/BlenderKeys/?fbclid=blocked" },
+  history: { state: null, replaceState() { throw new Error("History API blocked"); } },
+};
+assert.doesNotThrow(() => vm.runInNewContext(source, { window: blockedHistoryWindow, URL }));
+const app = fs.readFileSync(path.join(root, "lab/app.js"), "utf8");
+assert.ok(app.includes("function readPreference(key)"));
+assert.ok(app.includes("function writePreference(key, value)"));
+assert.ok(app.includes("navigator.clipboard && typeof navigator.clipboard.writeText"));
+assert.ok(app.includes("document.execCommand && document.execCommand(\"copy\")"));
+assert.ok(app.includes("window.matchMedia && window.matchMedia"));
+assert.ok(html.includes("addEventListener(\"unhandledrejection\""));
+
+console.log("Facebook in-app browser compatibility checks passed.");

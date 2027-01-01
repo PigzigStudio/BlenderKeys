@@ -48,8 +48,16 @@ const BUILTIN_META = {
   },
 };
 
+// Storage may be blocked in privacy-restricted in-app browsers.
+function readPreference(key) {
+  try { return window.localStorage.getItem(key); } catch { return null; }
+}
+function writePreference(key, value) {
+  try { window.localStorage.setItem(key, value); return true; } catch { return false; }
+}
+
 // Default sound ON (thock) unless user explicitly changed it
-const savedSfx = localStorage.getItem(STORAGE_SFX_KEY);
+const savedSfx = readPreference(STORAGE_SFX_KEY);
 const initialSfx = savedSfx && ["thock", "click", "soft", "off"].includes(savedSfx) ? savedSfx : "thock";
 const sfx = createSfxEngine(initialSfx);
 
@@ -152,6 +160,26 @@ function showToast(msg) {
   el.toast.hidden = false;
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => { el.toast.hidden = true; }, 2400);
+}
+
+async function copyText(value) {
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+    try { await navigator.clipboard.writeText(value); return true; } catch {}
+  }
+  const field = document.createElement("textarea");
+  field.value = value;
+  field.setAttribute("readonly", "");
+  field.style.position = "fixed";
+  field.style.opacity = "0";
+  field.style.pointerEvents = "none";
+  document.body.append(field);
+  field.select();
+  field.setSelectionRange(0, field.value.length);
+  let copied = false;
+  try { copied = Boolean(document.execCommand && document.execCommand("copy")); }
+  catch { copied = false; }
+  finally { field.remove(); }
+  return copied;
 }
 
 function loadCustomStorage() {
@@ -678,10 +706,12 @@ function setupEvents() {
 
   el.sfxSelect.addEventListener("change", () => {
     const next = sfx.setProfile(el.sfxSelect.value);
-    localStorage.setItem(STORAGE_SFX_KEY, next);
+    const saved = writePreference(STORAGE_SFX_KEY, next);
     updateSfxUi();
     if (next !== "off") sfx.playConfirm();
-    showToast(next === "off" ? "ปิดเสียง SFX แล้ว" : `เปลี่ยนเสียงเป็น ${next.toUpperCase()}`);
+    showToast(saved
+      ? (next === "off" ? "ปิดเสียง SFX แล้ว" : `เปลี่ยนเสียงเป็น ${next.toUpperCase()}`)
+      : "เปลี่ยนเสียงแล้ว แต่เบราว์เซอร์ไม่อนุญาตให้บันทึกการตั้งค่า");
   });
 
   el.brandHome.addEventListener("click", (e) => {
@@ -824,12 +854,12 @@ function setupEvents() {
   el.copyComboBtn.addEventListener("click", async () => {
     const entry = state.decorated.find((x) => x.id === state.selectedId);
     if (!entry) return;
-    try {
-      await navigator.clipboard.writeText(entry.displayKeys);
+    const copied = await copyText(entry.displayKeys);
+    if (copied) {
       sfx.playCopy();
       showToast(`คัดลอก "${entry.displayKeys}" แล้ว`);
-    } catch {
-      showToast("คัดลอกไม่สำเร็จ");
+    } else {
+      showToast("คัดลอกไม่สำเร็จ กรุณาเลือกข้อความแล้วคัดลอกเอง");
     }
   });
 
@@ -845,7 +875,7 @@ function setupEvents() {
   });
 
   el.heroStage.addEventListener("pointermove", (e) => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const rect = el.heroStage.getBoundingClientRect();
     const rx = ((e.clientY - rect.top) / rect.height - 0.5) * -16;
     const ry = ((e.clientX - rect.left) / rect.width - 0.5) * 20;
